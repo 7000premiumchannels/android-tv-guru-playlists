@@ -11,7 +11,6 @@
   <channel site="i.mjh.nz" site_id="Roku/all#483af83e821059b8b3f0825ae2d43e31" lang="en" xmltv_id="ABCNewsLive.us">ABC News Live</channel>
   <channel site="i.mjh.nz" site_id="Roku/all#409951b52fa75a1684ba8efe5b724e91" lang="en" xmltv_id="ACCDigitalNetwork.us">ACC Digital Network</channel>
   <channel site="i.mjh.nz" site_id="Plex/au#697140a85d851f5e69414688-63504925a97bd70eaef54f01" lang="en" xmltv_id="ACLCornholeTV.us">ACL Cornhole TV</channel>
-  <channel site="tvguide.com" site_id="9200004889" lang="en" xmltv_id="AE.us">A&amp;E</channel>
   <channel site="i.mjh.nz" site_id="Roku/all#147998bc965e584d9c6cc360b2c7ae4f" lang="en" xmltv_id="ALLBLKGems.us">ALLBLK Gems</channel>
   <channel site="i.mjh.nz" site_id="Roku/all#ee3feca0341056b7ac74c27e37ef085f" lang="en" xmltv_id="AMCThrillers.us">AMC Thrillers</channel>
   <channel site="i.mjh.nz" site_id="Roku/all#6727481eeb0951dfa692259e25055293" lang="en" xmltv_id="AMCenEspanol.us">AMC en Espanol</channel>
@@ -181,6 +180,7 @@
   <channel site="tvguide.com" site_id="9200004290" lang="en" xmltv_id="DiscoveryFamily.us">Discovery Family</channel>
   <channel site="tvguide.com" site_id="9200018475" lang="en" xmltv_id="DisneyChannel.us">Disney Channel</channel>
   <channel site="tvguide.com" site_id="9233009788" lang="en" xmltv_id="DisneyJunior.us">Disney Junior</channel>
+  <channel site="tvguide.com" site_id="9200004852" lang="en" xmltv_id="DisneyXD.us">Disney XD</channel>
   <channel site="i.mjh.nz" site_id="PlutoTV/us#5ce4475cd43850831ca91ce7" lang="en" xmltv_id="DoctorWhoClassic.us">Doctor Who Classic</channel>
   <channel site="i.mjh.nz" site_id="Plex/au#697140a85d851f5e69414688-614e286b2bac097ffd6fd6ab" lang="en" xmltv_id="DocumentaryPlus.us">Documentary+</channel>
   <channel site="i.mjh.nz" site_id="Roku/all#075852fcb99dfe2d55978f807de974ed" lang="en" xmltv_id="DogWhisperer.us">Dog Whisperer</channel>
@@ -222,6 +222,8 @@
   <channel site="i.mjh.nz" site_id="Roku/all#e0970e3e4ea951689b1a15f64b091cb1" lang="en" xmltv_id="FTFSports.us">FTF Sports</channel>
   <channel site="i.mjh.nz" site_id="Roku/all#10b859e5e8a1e710680c11dfdfb85c11" lang="en" xmltv_id="FUELTV.pt">FUEL TV</channel>
   <channel site="tvguide.com" site_id="9200006932" lang="en" xmltv_id="FX.us">FX</channel>
+  <channel site="tvguide.com" site_id="9200018644" lang="en" xmltv_id="FXX.us">FXX</channel>
+  <channel site="tvguide.com" site_id="9200020460" lang="en" xmltv_id="FYI.us">FYI</channel>
   <channel site="i.mjh.nz" site_id="Roku/all#aeef4f63419a5d5fabcf0055585f9ccc" lang="en" xmltv_id="FailArmy.us">FailArmy</channel>
   <channel site="i.mjh.nz" site_id="Roku/all#a88da21b1c6ec86578d222626cc5cb05" lang="en" xmltv_id="FamilyTies.us">Family Ties</channel>
   <channel site="i.mjh.nz" site_id="PlutoTV/gb#680bb31c56ff83bcd685d64e" lang="en" xmltv_id="Farscape.us">Farscape</channel>
@@ -337,6 +339,7 @@
   <channel site="i.mjh.nz" site_id="PlutoTV/fr#60549d97cd7b090007c73314" lang="en" xmltv_id="Lesfillesdacote.us">Les filles d'a cote</channel>
   <channel site="i.mjh.nz" site_id="PlutoTV/it#60a2837f8154ab0007c4dcdf" lang="en" xmltv_id="LesorelleMcLeod.us">Le sorelle McLeod</channel>
   <channel site="tvguide.com" site_id="9200020452" lang="en" xmltv_id="Lifetime.us">Lifetime</channel>
+  <channel site="tvguide.com" site_id="9233009825" lang="en" xmltv_id="LifetimeMovies.us">Lifetime Movies</channel>
   <channel site="i.mjh.nz" site_id="PlutoTV/us#51c75f7bb6f26ba1cd00002f" lang="en" xmltv_id="LittleStarsUniverse.us">Little Stars Universe</channel>
   <channel site="i.mjh.nz" site_id="Roku/all#f9c0d48b540a55dcb98b04d2cc8abf25" lang="en" xmltv_id="LiveNOWfromFOX.us">LiveNOW from FOX</channel>
   <channel site="i.mjh.nz" site_id="Roku/all#8b77c262c90652658b21fdb9ee292ab7" lang="en" xmltv_id="Localish.us">Localish</channel>
@@ -403,7 +406,6 @@
   <channel site="i.mjh.nz" site_id="Plex/ca#647f8d22a2fc3fadb4721685-60d4eddab2fdec002c141131" lang="en" xmltv_id="NEWKMOVIES.us">NEW K.MOVIES</channel>
   <channel site="i.mjh.nz" site_id="Plex/ca#647f8d22a2fc3fadb4721685-60d4edd7b2fdec002c14112d" lang="en" xmltv_id="NEWKPOP.us">NEW K-POP</channel>
   <channel site="i.mjh.nz" site_id="Roku/all#998e7fd5826653fc84880c91e2620a33" lang="en" xmltv_id="NFLChannel.us">NFL Channel</channel>
-  <channel site="tvguide.com" site_id="9200004330" lang="en" xmltv_id="NFLNetwork.us">NFL Network</channel>
   <channel site="tvguide.com" site_id="9233009455" lang="en" xmltv_id="NHLNetwork.us">NHL Network</channel>
   <channel site="i.mjh.nz" site_id="Roku/all#82bd10ceb52152a7adb6bdc5d776e794" lang="en" xmltv_id="NHRATV.us">NHRA TV</channel>
   <channel site="i.mjh.nz" site_id="PlutoTV/gb#6568a78d635c3c0008765f41" lang="en" xmltv_id="NOWRock.uk">NOW Rock</channel>
