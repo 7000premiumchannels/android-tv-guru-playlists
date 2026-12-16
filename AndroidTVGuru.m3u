@@ -5929,6 +5929,12 @@ https://mumt05.tangotv.in/87NeALx2OSCARMOVIESBHOJPURI/index.m3u8
 https://cdn.pishow.tv/ott/live/233/master.m3u8
 #EXTINF:-1 tvg-id="OSNMoviesAction.ae" tvg-name="OSN Movies Action" tvg-logo="" group-title="Movies & Classic TV",OSN Movies Action
 http://116.90.120.151:8000/play/a0ax/index.m3u8
+#EXTINF:-1 tvg-id="OSNMoviesAction.ae" tvg-name="OSN Movies Action" tvg-logo="" group-title="Movies & Classic TV",OSN Movies Action
+http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8
+#EXTINF:-1 tvg-id="OSNMoviesHollywood.ae" tvg-name="OSN Movies Hollywood" tvg-logo="" group-title="Movies & Classic TV",OSN Movies Hollywood
+http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8
+#EXTINF:-1 tvg-id="OSNSeriesPrime.ae" tvg-name="OSN Series Prime" tvg-logo="" group-title="Movies & Classic TV",OSN Series Prime
+http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
 #EXTINF:-1 tvg-id="OuterSphere.us" tvg-name="OuterSphere" tvg-logo="" group-title="Movies & Classic TV",OuterSphere
 https://jmp2.uk/plu-66c638726838ee00085ac20d.m3u8
 #EXTINF:-1 tvg-id="OuterSphere.us" tvg-name="OuterSphere" tvg-logo="" group-title="Movies & Classic TV",OuterSphere
@@ -6721,6 +6727,10 @@ https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8
 https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
 #EXTINF:-1 tvg-id="TCM.us" tvg-name="TCM" tvg-logo="" group-title="Movies & Classic TV",TCM
 https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8
+#EXTINF:-1 tvg-id="TCMMiddleEast.us" tvg-name="TCM Middle East" tvg-logo="" group-title="Movies & Classic TV",TCM Middle East
+http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
+#EXTINF:-1 tvg-id="TCMMiddleEast.us" tvg-name="TCM Middle East" tvg-logo="" group-title="Movies & Classic TV",TCM Middle East
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_tcm_hd/index.m3u8
 #EXTINF:-1 tvg-id="TelecineAction.br" tvg-name="Telecine Action" tvg-logo="" group-title="Movies & Classic TV",Telecine Action
 http://46.151.196.223:14326
 #EXTINF:-1 tvg-id="TelecineCult.br" tvg-name="Telecine Cult" tvg-logo="" group-title="Movies & Classic TV",Telecine Cult
@@ -7230,6 +7240,8 @@ http://181.78.12.119:16123/play/ch01/index.m3u8
 #EXTINF:-1 tvg-id="BabyTV.uk" tvg-name="BabyTV" tvg-logo="" group-title="Kids & Family",BabyTV
 https://cdnbarinas.tvzamora.com/babytv/index.m3u8
 #EXTINF:-1 tvg-id="BabyTV.uk" tvg-name="BabyTV" tvg-logo="" group-title="Kids & Family",BabyTV
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8
+#EXTINF:-1 tvg-id="BabyTV.uk" tvg-name="BabyTV" tvg-logo="" group-title="Kids & Family",BabyTV
 https://saran-live.ercdn.net/babytv/index.m3u8
 #EXTINF:-1 tvg-id="Balapan.kz" tvg-name="Balapan" tvg-logo="" group-title="Kids & Family",Balapan
 https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
@@ -7399,6 +7411,8 @@ https://streaming.sattvgo.com.br/BOOMERANG_HD/playlist.m3u8
 http://45.173.12.70:8000/play/a0hh
 #EXTINF:-1 tvg-id="CartoonitoLatinAmerica.us" tvg-name="Cartoonito Latin America" tvg-logo="" group-title="Kids & Family",Cartoonito Latin America
 https://cdnbarinas.tvzamora.com/cartoonito/index.m3u8
+#EXTINF:-1 tvg-id="CartoonitoLatinAmerica.us" tvg-name="Cartoonito Latin America" tvg-logo="" group-title="Kids & Family",Cartoonito Latin America
+http://200.50.155.180:8010/play/cartoonito/index.m3u8
 #EXTINF:-1 tvg-id="CartoonitoMENA.uk" tvg-name="Cartoonito MENA" tvg-logo="" group-title="Kids & Family",Cartoonito MENA
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8
 #EXTINF:-1 tvg-id="CBBC.uk" tvg-name="CBBC" tvg-logo="" group-title="Kids & Family",CBBC
@@ -8015,6 +8029,8 @@ https://freem3u.xyz/api/live/play.m3u8?vid=179
 https://vmttv.dpdns.org/tv360?id=187
 #EXTINF:-1 tvg-id="ORFKids.at" tvg-name="ORF Kids" tvg-logo="" group-title="Kids & Family",ORF Kids
 https://web12.mdn.ors.at/orf/web12/qxa/manifest.mpd
+#EXTINF:-1 tvg-id="OSNFamily.ae" tvg-name="OSN Family" tvg-logo="" group-title="Kids & Family",OSN Family
+http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8
 #EXTINF:-1 tvg-id="PBSKids.us" tvg-name="PBS Kids" tvg-logo="" group-title="Kids & Family",PBS Kids
 https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
 #EXTINF:-1 tvg-id="PBSKids.us" tvg-name="PBS Kids" tvg-logo="" group-title="Kids & Family",PBS Kids
@@ -8351,8 +8367,6 @@ http://181.224.255.210:8001/play/a0ou/index.m3u8?hls
 https://cdnbarinas.tvzamora.com/tooncast/index.m3u8
 #EXTINF:-1 tvg-id="Tooncast.us" tvg-name="Tooncast" tvg-logo="" group-title="Kids & Family",Tooncast
 http://190.61.42.218:9000/play/a06i/index.m3u8
-#EXTINF:-1 tvg-id="TooncastBrasil.br" tvg-name="Tooncast Brasil" tvg-logo="" group-title="Kids & Family",Tooncast Brasil
-https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8
 #EXTINF:-1 tvg-id="ToonGoggles.us" tvg-name="ToonGoggles" tvg-logo="" group-title="Kids & Family",ToonGoggles
 https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/playlist/amg01329-otterainc-toongoggles-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="ToonGoggles.us" tvg-name="ToonGoggles" tvg-logo="" group-title="Kids & Family",ToonGoggles
@@ -8407,6 +8421,8 @@ https://fta.ektv.in/live/688/master.m3u8
 https://mumt05.tangotv.in/87NeALx2UNIQUETV/index.m3u8
 #EXTINF:-1 tvg-id="UpinIpinChannel.my" tvg-name="Upin & Ipin Channel" tvg-logo="" group-title="Kids & Family",Upin & Ipin Channel
 https://ta-sg1.vidinfra.com/ta-sg1/68569c4d-0568-4933-83b2-f3b3bc32fe45/master.m3u8
+#EXTINF:-1 tvg-id="UrbanKids.br" tvg-name="Urban Kids" tvg-logo="" group-title="Kids & Family",Urban Kids
+https://streaming.sattvgo.com.br/URBAN_KIDS/playlist.m3u8
 #EXTINF:-1 tvg-id="Vgostyakhuskazki.ru" tvg-name="V gostyakh u skazki" tvg-logo="" group-title="Kids & Family",V gostyakh u skazki
 https://fs.uplink.kz/v_gostyah_u_skazki/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="VTV.id" tvg-name="VTV" tvg-logo="" group-title="Kids & Family",VTV
@@ -11948,6 +11964,8 @@ http://186.33.57.100:8000/play/a20k/index.m3u8
 #EXTINF:-1 tvg-id="EWTN.us" tvg-name="EWTN" tvg-logo="" group-title="Religious",EWTN
 http://38.250.174.39:8199/play/a02y/index.m3u8
 #EXTINF:-1 tvg-id="EWTN.us" tvg-name="EWTN" tvg-logo="" group-title="Religious",EWTN
+https://streaming.sattvgo.com.br/EWTN/playlist.m3u8
+#EXTINF:-1 tvg-id="EWTN.us" tvg-name="EWTN" tvg-logo="" group-title="Religious",EWTN
 https://cdn3.wowza.com/1/SmVrQmZCUXZhVDgz/b3J3MFJv/hls/live/playlist.m3u8
 #EXTINF:-1 tvg-id="EWTN.us" tvg-name="EWTN" tvg-logo="" group-title="Religious",EWTN
 https://cdn3.wowza.com/1/TUI5dU5ucnUxdGFD/ZFlVeGRl/hls/live/playlist.m3u8
@@ -13261,12 +13279,16 @@ https://america-live.argosworkspace.com/america/index.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/83.m3u8
 #EXTINF:-1 tvg-id="AmericaParaguay.py" tvg-name="America Paraguay" tvg-logo="" group-title="Spanish",America Paraguay
 https://tv.mitvparaguay.com/hls?id=americatv&type=hls
+#EXTINF:-1 tvg-id="AmericaSports.ar" tvg-name="America Sports" tvg-logo="" group-title="Spanish",America Sports
+http://200.50.155.180:8010/play/a0h0d/index.m3u8
 #EXTINF:-1 tvg-id="AmericaTelevision.pe" tvg-name="America Television" tvg-logo="" group-title="Spanish",America Television
 http://190.93.224.42/AMERICA-TV/index.m3u8
 #EXTINF:-1 tvg-id="AmericaTelevision.pe" tvg-name="America Television" tvg-logo="" group-title="Spanish",America Television
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/america.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="AmericaTelevision.pe" tvg-name="America Television" tvg-logo="" group-title="Spanish",America Television
 http://38.250.174.39:8199/play/a017/index.m3u8
+#EXTINF:-1 tvg-id="AmericaTelevision.pe" tvg-name="America Television" tvg-logo="" group-title="Spanish",America Television
+http://200.50.155.180:8010/play/PERU01/index.m3u8
 #EXTINF:-1 tvg-id="AmericaTV.ar" tvg-name="America TV" tvg-logo="" group-title="Spanish",America TV
 https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
 #EXTINF:-1 tvg-id="AmigosTVChiquimula.gt" tvg-name="Amigos TV Chiquimula" tvg-logo="" group-title="Spanish",Amigos TV Chiquimula
@@ -13323,6 +13345,8 @@ https://5ca9af4645e15.streamlock.net/grd/videogrd/playlist.m3u8
 https://unlimited6-cl.dps.live/atv/atv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ANTV.ve" tvg-name="ANTV" tvg-logo="" group-title="Spanish",ANTV
 http://181.78.8.199:8000/play/a0fo/index.m3u8
+#EXTINF:-1 tvg-id="ANTV.ve" tvg-name="ANTV" tvg-logo="" group-title="Spanish",ANTV
+https://cdnbarinas.tvzamora.com/antv/index.m3u8
 #EXTINF:-1 tvg-id="AnzoateguiTV.ve" tvg-name="Anzoategui TV" tvg-logo="" group-title="Spanish",Anzoategui TV
 https://vcp2.myplaytv.com/anzoateguitv/anzoateguitv/playlist.m3u8
 #EXTINF:-1 tvg-id="ArabiTVYecla.es" tvg-name="Arabi TV Yecla" tvg-logo="" group-title="Spanish",Arabi TV Yecla
@@ -13549,6 +13573,8 @@ http://190.181.61.93:8000/play/a00u/index.m3u8
 https://hls.tvabierta.net/hls/boliviatv.m3u8
 #EXTINF:-1 tvg-id="Bolivision.bo" tvg-name="Bolivision" tvg-logo="" group-title="Spanish",Bolivision
 http://190.181.61.93:8000/play/a00j/index.m3u8
+#EXTINF:-1 tvg-id="Bolivision.bo" tvg-name="Bolivision" tvg-logo="" group-title="Spanish",Bolivision
+http://200.50.155.180:8010/play/BOLIVISIONHD/index.m3u8
 #EXTINF:-1 tvg-id="Bolivision.bo" tvg-name="Bolivision" tvg-logo="" group-title="Spanish",Bolivision
 http://15.204.246.24:8080/BolivisionHD/index.m3u8
 #EXTINF:-1 tvg-id="Bolivision.bo" tvg-name="Bolivision" tvg-logo="" group-title="Spanish",Bolivision
@@ -14439,6 +14465,8 @@ https://zylo-cinefriki-rakuten.amagi.tv/playlist.m3u8
 https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/CineWestern_ES.m3u8
 #EXTINF:-1 tvg-id="CineWestern.es" tvg-name="Cine Western" tvg-logo="" group-title="Spanish",Cine Western
 https://amg00711-zylo-amg00711c9-rakuten-es-5783.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewesternes-rakutenes/playlist.m3u8
+#EXTINF:-1 tvg-id="CineAr.ar" tvg-name="Cine.Ar" tvg-logo="" group-title="Spanish",Cine.Ar
+http://200.50.155.180:8010/play/a0h12/index.m3u8
 #EXTINF:-1 tvg-id="CineLatino.mx" tvg-name="CineLatino" tvg-logo="" group-title="Spanish",CineLatino
 http://168.196.127.137:6001/play/a08o/index.m3u8
 #EXTINF:-1 tvg-id="CineLatino.mx" tvg-name="CineLatino" tvg-logo="" group-title="Spanish",CineLatino
@@ -17255,6 +17283,8 @@ http://200.115.120.1:8000/play/ca246/index.m3u8
 http://38.134.250.110:8000/play/a012/index.m3u8
 #EXTINF:-1 tvg-id="Teleantioquia.co" tvg-name="Teleantioquia" tvg-logo="" group-title="Spanish",Teleantioquia
 https://liveingesta118.cdnmedia.tv/teleantioquialive/smil:dvrlive.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Teleantioquia.co" tvg-name="Teleantioquia" tvg-logo="" group-title="Spanish",Teleantioquia
+http://200.50.155.180:8010/play/TELEANTIOQUIA/index.m3u8
 #EXTINF:-1 tvg-id="TeleantioquiaPlus.co" tvg-name="Teleantioquia Plus" tvg-logo="" group-title="Spanish",Teleantioquia Plus
 http://200.122.223.13:55000/play/teleantioquia-go-tdt/index.m3u8
 #EXTINF:-1 tvg-id="TeleAragua.ve" tvg-name="TeleAragua" tvg-logo="" group-title="Spanish",TeleAragua
@@ -17329,8 +17359,6 @@ https://live20.bozztv.com/giatv/giatv-canal9/canal9/chunks.m3u8
 https://cloud2.streaminglivehd.com:1936/8224/8224/playlist.m3u8
 #EXTINF:-1 tvg-id="Teledeporte.es" tvg-name="Teledeporte" tvg-logo="" group-title="Spanish",Teledeporte
 https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8
-#EXTINF:-1 tvg-id="Telefe.ar" tvg-name="Telefe" tvg-logo="" group-title="Spanish",Telefe
-http://45.173.231.22:8000/play/a053/index.m3u8
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-name="Telefe" tvg-logo="" group-title="Spanish",Telefe
 http://181.224.255.210:8001/play/a0q5
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-name="Telefe" tvg-logo="" group-title="Spanish",Telefe
@@ -18361,6 +18389,8 @@ https://videoserver.tmcreativos.com:19360/visionnoticias/visionnoticias.m3u8
 https://cloudvideo.servers10.com:8081/8198/index.m3u8
 #EXTINF:-1 tvg-id="Volver.ar" tvg-name="Volver" tvg-logo="" group-title="Spanish",Volver
 http://138.121.113.175:8000/play/a04r/index.m3u8
+#EXTINF:-1 tvg-id="Volver.ar" tvg-name="Volver" tvg-logo="" group-title="Spanish",Volver
+http://200.50.155.180:8010/play/a0h0l/index.m3u8
 #EXTINF:-1 tvg-id="VosTV.bo" tvg-name="Vos TV" tvg-logo="" group-title="Spanish",Vos TV
 https://edge.enhdtv.com/vostv/index.m3u8
 #EXTINF:-1 tvg-id="VosTV.bo" tvg-name="Vos TV" tvg-logo="" group-title="Spanish",Vos TV
@@ -18781,6 +18811,8 @@ https://live20.bozztv.com/akamaissh101/ssh101/d3tvnet/playlist.m3u8
 https://tv.daabaaru.bj/hls/live.m3u8
 #EXTINF:-1 tvg-id="DabangaTV.sd" tvg-name="Dabanga TV" tvg-logo="" group-title="African & Caribbean",Dabanga TV
 https://hls.dabangasudan.org/hls/stream.m3u8
+#EXTINF:-1 tvg-id="DabangaTV.sd" tvg-name="Dabanga TV" tvg-logo="" group-title="African & Caribbean",Dabanga TV
+http://edge01.cdn.omxx.net/live/ar/sd/xx/dabanga/index.m3u8
 #EXTINF:-1 tvg-id="DacwaTV.ke" tvg-name="Dacwa TV" tvg-logo="" group-title="African & Caribbean",Dacwa TV
 https://ap02.iqplay.tv:8082/iqb8002/d13w1/playlist.m3u8
 #EXTINF:-1 tvg-id="DBSTV.lc" tvg-name="DBS TV" tvg-logo="" group-title="African & Caribbean",DBS TV
@@ -18793,6 +18825,10 @@ https://vdo3.pro-fhi.net:3218/stream/play.m3u8
 https://stream.digitalchannel.bj/live/ds_64de185c18c9d786a760f01e0e592348.m3u8
 #EXTINF:-1 tvg-id="DigitalCongoTV.cd" tvg-name="Digital Congo TV" tvg-logo="" group-title="African & Caribbean",Digital Congo TV
 http://51.254.199.122:8080/DigitalCongoTV/index.m3u8
+#EXTINF:-1 tvg-id="DMC.eg" tvg-name="DMC" tvg-logo="" group-title="African & Caribbean",DMC
+http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8
+#EXTINF:-1 tvg-id="DMCDrama.eg" tvg-name="DMC Drama" tvg-logo="" group-title="African & Caribbean",DMC Drama
+http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8
 #EXTINF:-1 tvg-id="DodomaTV.tz" tvg-name="Dodoma TV" tvg-logo="" group-title="African & Caribbean",Dodoma TV
 https://goliveafrica.media:9998/live/625965017ed69/index.m3u8
 #EXTINF:-1 tvg-id="DondeDieuTV.ng" tvg-name="Don de Dieu TV" tvg-logo="" group-title="African & Caribbean",Don de Dieu TV
@@ -18829,6 +18865,8 @@ https://streaming.ecotv.co.mz/hls/index.m3u8
 https://rtmp.edentv.bj/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ElBiladTV.dz" tvg-name="El Bilad TV" tvg-logo="" group-title="African & Caribbean",El Bilad TV
 http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8
+#EXTINF:-1 tvg-id="ElHayatTV.dz" tvg-name="El Hayat TV" tvg-logo="" group-title="African & Caribbean",El Hayat TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/el_hayat_algerie/index.m3u8
 #EXTINF:-1 tvg-id="ElRadio9090FM.eg" tvg-name="El Radio 9090 FM" tvg-logo="" group-title="African & Caribbean",El Radio 9090 FM
 https://9090video.mobtada.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ElWatania1.tn" tvg-name="El Watania 1" tvg-logo="" group-title="African & Caribbean",El Watania 1
@@ -19391,10 +19429,14 @@ https://cdn.freevisiontv.co.za/sttv/smil:soweto.stream.smil/playlist.m3u8
 https://ams-2629.antmedia.cloud/LiveApp/streams/spark2026_adaptive.m3u8
 #EXTINF:-1 tvg-id="SpeedlineTV.bj" tvg-name="Speedline TV" tvg-logo="" group-title="African & Caribbean",Speedline TV
 https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/dbe59037-07a0-4f1c-82a2-7de94b4b62d2/index.m3u8
+#EXTINF:-1 tvg-id="SSBCTV.ss" tvg-name="SSBC TV" tvg-logo="" group-title="African & Caribbean",SSBC TV
+http://edge01.cdn.omxx.net/live/ar/sd/xx/ssbc/index.m3u8
 #EXTINF:-1 tvg-id="StoryChannelTV.ma" tvg-name="StoryChannel TV" tvg-logo="" group-title="African & Caribbean",StoryChannel TV
 https://136044159.r.cdnsun.net/storychannel.m3u8
 #EXTINF:-1 tvg-id="SudanTV.sd" tvg-name="Sudan TV" tvg-logo="" group-title="African & Caribbean",Sudan TV
 https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8
+#EXTINF:-1 tvg-id="SudanTV.sd" tvg-name="Sudan TV" tvg-logo="" group-title="African & Caribbean",Sudan TV
+http://edge01.cdn.omxx.net/live/ar/sd/xx/sudan/index.m3u8
 #EXTINF:-1 tvg-id="SunnaTV.ng" tvg-name="Sunna TV" tvg-logo="" group-title="African & Caribbean",Sunna TV
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_015/Stream/playlist.m3u8
 #EXTINF:-1 tvg-id="SunuLabelTV.sn" tvg-name="SunuLabel TV" tvg-logo="" group-title="African & Caribbean",SunuLabel TV
@@ -19419,6 +19461,8 @@ https://stream-134630.castr.net/5fe35eae8c53540cab83659a/live_12bb7dc0590211f195
 https://stream-134630.castr.net/5fe35eae8c53540cab83659a/live_31dabe40323511f08b8efff0016f3b67/index.m3u8
 #EXTINF:-1 tvg-id="TayariWestTV.ug" tvg-name="Tayari West TV" tvg-logo="" group-title="African & Caribbean",Tayari West TV
 https://stream.hydeinnovations.com/tarari-west/index.m3u8
+#EXTINF:-1 tvg-id="TaybaTV.sd" tvg-name="Tayba TV" tvg-logo="" group-title="African & Caribbean",Tayba TV
+http://edge01.cdn.omxx.net/live/ar/sd/xx/tayba_tv/index.m3u8
 #EXTINF:-1 tvg-id="TBC1.tz" tvg-name="TBC1" tvg-logo="" group-title="African & Caribbean",TBC1
 https://stream-134630.castr.net/5fe35eae8c53540cab83659a/live_67aeec90584911f1ab60174d68f7c06e/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="TBC1.tz" tvg-name="TBC1" tvg-logo="" group-title="African & Caribbean",TBC1
@@ -19857,6 +19901,8 @@ http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
 http://15.204.246.24:8080/AnimalPlanetHD/index.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us" tvg-name="Animal Planet Latin America" tvg-logo="" group-title="Other US Public Channels",Animal Planet Latin America
 https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8
+#EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us" tvg-name="Animal Planet Latin America" tvg-logo="" group-title="Other US Public Channels",Animal Planet Latin America
+http://200.50.155.180:8010/play/animal/index.m3u8
 #EXTINF:-1 tvg-id="AnimationPlus.us" tvg-name="Animation+" tvg-logo="" group-title="Other US Public Channels",Animation+
 https://pb-ioe9d0fpkd6pp.akamaized.net/playlist.m3u8
 #EXTINF:-1 tvg-id="AnimexHIDIVE.us" tvg-name="Anime x HIDIVE" tvg-logo="" group-title="Other US Public Channels",Anime x HIDIVE
@@ -22209,6 +22255,8 @@ https://amg00441-amg00441c1-rakuten-us-6050.playouts.now.amagi.tv/playlist.m3u8
 https://d4483wsd7yl91.cloudfront.net/The_Design_Network.m3u8
 #EXTINF:-1 tvg-id="TheDesignNetwork.us" tvg-name="The Design Network" tvg-logo="" group-title="Other US Public Channels",The Design Network
 https://amg00441-amg00441c1-xumo-us-5144.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TheFilipinoChannelMiddleEast.us" tvg-name="The Filipino Channel Middle East" tvg-logo="" group-title="Other US Public Channels",The Filipino Channel Middle East
+http://edge01.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8
 #EXTINF:-1 tvg-id="TheHillTV.us" tvg-name="The Hill TV" tvg-logo="" group-title="Other US Public Channels",The Hill TV
 https://amg01312-cw-amg01312c15-firetv-us-3444.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TheHillTV.us" tvg-name="The Hill TV" tvg-logo="" group-title="Other US Public Channels",The Hill TV
@@ -22629,6 +22677,14 @@ http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8
 #EXTINF:-1 tvg-id="NTVUAEHD.ae" tvg-name="NTV UAE HD" tvg-logo="" group-title="Other International - AE",NTV UAE HD
 https://stream.logichost.in/NTV/live/chunklist_w833817414.m3u8
+#EXTINF:-1 tvg-id="OSNMezze.ae" tvg-name="OSN Mezze" tvg-logo="" group-title="Other International - AE",OSN Mezze
+http://edge01.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8
+#EXTINF:-1 tvg-id="OSNShowcase.ae" tvg-name="OSN Showcase" tvg-logo="" group-title="Other International - AE",OSN Showcase
+http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase/index.m3u8
+#EXTINF:-1 tvg-id="OSNYahala.ae" tvg-name="OSN Yahala" tvg-logo="" group-title="Other International - AE",OSN Yahala
+http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8
+#EXTINF:-1 tvg-id="OSNYahalaBilArabi.ae" tvg-name="OSN Yahala Bil Arabi" tvg-logo="" group-title="Other International - AE",OSN Yahala Bil Arabi
+http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8
 #EXTINF:-1 tvg-id="Pulse95Radio.ae" tvg-name="Pulse95 Radio" tvg-logo="" group-title="Other International - AE",Pulse95 Radio
 https://svs.itworkscdn.net/pulse95live/pulse96/playlist.m3u8
 #EXTINF:-1 tvg-id="SharjahRadio.ae" tvg-name="Sharjah Radio" tvg-logo="" group-title="Other International - AE",Sharjah Radio
@@ -23077,6 +23133,8 @@ https://aovivo.equipea.com.br:5443/aovivort/streams/pshRLrnv6isXq7RG474756777404
 https://5b01a3d32b65c.streamlock.net:1936/tvalpha/tvalpha/playlist.m3u8
 #EXTINF:-1 tvg-id="AmazonSat.br" tvg-name="Amazon Sat" tvg-logo="" group-title="Other International - BR",Amazon Sat
 https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
+#EXTINF:-1 tvg-id="AnimalPlanet.br" tvg-name="Animal Planet" tvg-logo="" group-title="Other International - BR",Animal Planet
+https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="ArarunaTV.br" tvg-name="Araruna TV" tvg-logo="" group-title="Other International - BR",Araruna TV
 https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
 #EXTINF:-1 tvg-id="Arte1.br" tvg-name="Arte 1" tvg-logo="" group-title="Other International - BR",Arte 1
@@ -23161,6 +23219,8 @@ http://189.14.239.62:1935/webtv/livestream1/playlist.m3u8
 https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8
 #EXTINF:-1 tvg-id="ConexaoTV.br" tvg-name="Conexao TV" tvg-logo="" group-title="Other International - BR",Conexao TV
 https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="ConexaoTV.br" tvg-name="Conexao TV" tvg-logo="" group-title="Other International - BR",Conexao TV
+https://5ffab78b24f94.streamlock.net/conexaotv/conexaotv/playlist.m3u8
 #EXTINF:-1 tvg-id="CulturaFast.br" tvg-name="Cultura Fast" tvg-logo="" group-title="Other International - BR",Cultura Fast
 https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8
 #EXTINF:-1 tvg-id="CulturaPara.br" tvg-name="Cultura Para" tvg-logo="" group-title="Other International - BR",Cultura Para
@@ -23187,6 +23247,8 @@ https://srt01.logicahost.com.br/kc_eutv/index.m3u8
 https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8
 #EXTINF:-1 tvg-id="FishTV.br" tvg-name="Fish TV" tvg-logo="" group-title="Other International - BR",Fish TV
 http://170.83.16.50/FISH_TV/index.m3u8
+#EXTINF:-1 tvg-id="FishTV.br" tvg-name="Fish TV" tvg-logo="" group-title="Other International - BR",Fish TV
+https://streaming.sattvgo.com.br/FISH_TV_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="ForaTedioTV.br" tvg-name="Fora Tedio TV" tvg-logo="" group-title="Other International - BR",Fora Tedio TV
 https://stmv2.srvif.com/foratedio/foratedio/playlist.m3u8
 #EXTINF:-1 tvg-id="Futura.br" tvg-name="Futura" tvg-logo="" group-title="Other International - BR",Futura
@@ -23422,6 +23484,8 @@ https://cdn-5.nxplay.com.br/TV_CULTURA/index.m3u8
 #EXTINF:-1 tvg-id="TVCultura.br" tvg-name="TV Cultura" tvg-logo="" group-title="Other International - BR",TV Cultura
 https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 #EXTINF:-1 tvg-id="TVCultura.br" tvg-name="TV Cultura" tvg-logo="" group-title="Other International - BR",TV Cultura
+https://streaming.sattvgo.com.br/TV_CULTURA_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="TVCultura.br" tvg-name="TV Cultura" tvg-logo="" group-title="Other International - BR",TV Cultura
 https://jmp2.uk/plu-62e010e6cd663f0007e57dc8.m3u8
 #EXTINF:-1 tvg-id="TVCuruca.br" tvg-name="TV Curuca" tvg-logo="" group-title="Other International - BR",TV Curuca
 https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u8
@@ -23445,6 +23509,8 @@ http://wse01.logicahost.com.br:1935/tvdigitalbirigui/_definst_/tvdigitalbirigui/
 https://5d82644094cc0.streamlock.net/empiremagazinetv/empiremagazinetv/playlist.m3u8
 #EXTINF:-1 tvg-id="TVEncontrodasAguas.br" tvg-name="TV Encontro das Aguas" tvg-logo="" group-title="Other International - BR",TV Encontro das Aguas
 https://stmv7.samcast.com.br/sistemaencontrodasaguas/sistemaencontrodasaguas/playlist.m3u8
+#EXTINF:-1 tvg-id="TVEscola.br" tvg-name="TV Escola" tvg-logo="" group-title="Other International - BR",TV Escola
+https://streaming.sattvgo.com.br/TV_ESCOLA/playlist.m3u8
 #EXTINF:-1 tvg-id="TVFronteira.br" tvg-name="TV Fronteira" tvg-logo="" group-title="Other International - BR",TV Fronteira
 https://tvfronteira.brasilstream.com.br/hls/tvfronteira/index.m3u8
 #EXTINF:-1 tvg-id="TVFuturo.br" tvg-name="TV Futuro" tvg-logo="" group-title="Other International - BR",TV Futuro
@@ -23509,6 +23575,8 @@ http://45.177.114.115/TV_RA_TIM_BUM/index.m3u8
 http://170.83.49.66:8083/TVRATIMBUMHD/index.m3u8
 #EXTINF:-1 tvg-id="TVRaTimBum.br" tvg-name="TV Ra Tim Bum" tvg-logo="" group-title="Other International - BR",TV Ra Tim Bum
 http://186.219.52.187/ratimbum/index.m3u8
+#EXTINF:-1 tvg-id="TVRaTimBum.br" tvg-name="TV Ra Tim Bum" tvg-logo="" group-title="Other International - BR",TV Ra Tim Bum
+https://streaming.sattvgo.com.br/RATIMBUM/playlist.m3u8
 #EXTINF:-1 tvg-id="TVSaoRaimundo.br" tvg-name="TV Sao Raimundo" tvg-logo="" group-title="Other International - BR",TV Sao Raimundo
 https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8
 #EXTINF:-1 tvg-id="TVSenado.br" tvg-name="TV Senado" tvg-logo="" group-title="Other International - BR",TV Senado
@@ -23569,6 +23637,8 @@ https://umatv.nuvemplay.live/hls/stream.m3u8
 https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token=
 #EXTINF:-1 tvg-id="UniTVPortoAlegre.br" tvg-name="UniTV Porto Alegre" tvg-logo="" group-title="Other International - BR",UniTV Porto Alegre
 http://unitvaovivo.ufrgs.br:8080/live.ogg
+#EXTINF:-1 tvg-id="UrbanDocs.br" tvg-name="Urban Docs" tvg-logo="" group-title="Other International - BR",Urban Docs
+https://streaming.sattvgo.com.br/URBAN_DOCS/playlist.m3u8
 #EXTINF:-1 tvg-id="VRTChannel.br" tvg-name="VRT Channel" tvg-logo="" group-title="Other International - BR",VRT Channel
 https://sistemavrt.vrtchannel.tv.br:3473/stream/play.m3u8
 #EXTINF:-1 tvg-id="WooHoo.br" tvg-name="WooHoo" tvg-logo="" group-title="Other International - BR",WooHoo
@@ -32699,6 +32769,8 @@ https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/playlist.m3u8
 http://albuk.dyndns.tv:1935/albuk/albuk.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="AnandTV.uk" tvg-name="Anand TV" tvg-logo="" group-title="Other International - UK",Anand TV
 https://live-anandtv.anandmedia.net/anandtvapp/anandtv/index.m3u8
+#EXTINF:-1 tvg-id="AnimalPlanetEurope.uk" tvg-name="Animal Planet Europe" tvg-logo="" group-title="Other International - UK",Animal Planet Europe
+http://edge01.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
 #EXTINF:-1 tvg-id="ATNBanglaUK.uk" tvg-name="ATN Bangla UK" tvg-logo="" group-title="Other International - UK",ATN Bangla UK
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="BBCAlba.uk" tvg-name="BBC Alba" tvg-logo="" group-title="Other International - UK",BBC Alba
@@ -33011,6 +33083,8 @@ https://cd198.anystream.uk:9092/iqapp/d33ntv/playlist.m3u8
 https://ap02.iqplay.tv:8082/iqb8002/d33ntv/playlist.m3u8
 #EXTINF:-1 tvg-id="DerTV.uk" tvg-name="Der TV" tvg-logo="" group-title="Other International - UK",Der TV
 https://stream.berosat.live/hls/der-tv/der-tv.m3u8
+#EXTINF:-1 tvg-id="DMAX.uk" tvg-name="DMAX" tvg-logo="" group-title="Other International - UK",DMAX
+http://85.237.89.70:9590/uk-s/Dmax/index.m3u8
 #EXTINF:-1 tvg-id="EnglishClubTV.uk" tvg-name="English Club TV" tvg-logo="" group-title="Other International - UK",English Club TV
 https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
 #EXTINF:-1 tvg-id="ENTChannel.uk" tvg-name="ENT Channel" tvg-logo="" group-title="Other International - UK",ENT Channel
