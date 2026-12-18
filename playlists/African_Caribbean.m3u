@@ -39,8 +39,6 @@ https://live.acwugtv.com/hls/stream.m3u8
 https://rrsatrtmp.tulix.tv/addis1/addis1multi.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AdinkraTV.gh" tvg-name="Adinkra TV" tvg-logo="" group-title="African & Caribbean",Adinkra TV
 https://59d39900ebfb8.streamlock.net/adinkratvny/adinkratvny/playlist.m3u8
-#EXTINF:-1 tvg-id="ADOTV.bj" tvg-name="ADO TV" tvg-logo="" group-title="African & Caribbean",ADO TV
-https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8
 #EXTINF:-1 tvg-id="AfricaTV3.ng" tvg-name="Africa TV3" tvg-logo="" group-title="African & Caribbean",Africa TV3
 http://africatv.live.net.sa:1935/live/africatv3/playlist.m3u8
 #EXTINF:-1 tvg-id="AfrikInfoTV.gn" tvg-name="Afrik Info TV" tvg-logo="" group-title="African & Caribbean",Afrik Info TV
@@ -71,6 +69,8 @@ http://185.9.2.18/chid_205/index.m3u8
 https://starmenajo.com/hls/almasar/index.m3u8
 #EXTINF:-1 tvg-id="AlMasriyah.eg" tvg-name="Al Masriyah" tvg-logo="" group-title="African & Caribbean",Al Masriyah
 http://185.9.2.18/chid_247/index.m3u8
+#EXTINF:-1 tvg-id="AlQaheraNews.eg" tvg-name="Al Qahera News" tvg-logo="" group-title="African & Caribbean",Al Qahera News
+http://edge01.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8
 #EXTINF:-1 tvg-id="AL24News.dz" tvg-name="AL24 News" tvg-logo="" group-title="African & Caribbean",AL24 News
 https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8
 #EXTINF:-1 tvg-id="AlfathSonnahTV.eg" tvg-name="Alfath Sonnah TV" tvg-logo="" group-title="African & Caribbean",Alfath Sonnah TV
@@ -134,6 +134,8 @@ https://live-hls-qunv.livepush.io/live_cdn/em8A-kbzIfHqu73/index.m3u8
 #EXTINF:-1 tvg-id="BenieTV.ci" tvg-name="Benie TV" tvg-logo="" group-title="African & Caribbean",Benie TV
 https://tv.voozmedia.fun/benietv/index.m3u8
 #EXTINF:-1 tvg-id="BeninTVJunior.bj" tvg-name="Benin TV Junior" tvg-logo="" group-title="African & Caribbean",Benin TV Junior
+https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8
+#EXTINF:-1 tvg-id="BeninTVJunior.bj" tvg-name="Benin TV Junior" tvg-logo="" group-title="African & Caribbean",Benin TV Junior
 https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="BeninWebTV.bj" tvg-name="Benin Web TV" tvg-logo="" group-title="African & Caribbean",Benin Web TV
 https://stream.beninwebtv.bj/2/live/stream.m3u8
@@ -193,6 +195,12 @@ https://video2.getstreamhosting.com:19360/8216/8216.m3u8
 https://webstreaming-3.viewmedia.tv/web_031/Stream/playlist.m3u8
 #EXTINF:-1 tvg-id="CaviTV.gn" tvg-name="Cavi TV" tvg-logo="" group-title="African & Caribbean",Cavi TV
 https://broadlio.com/hls/tv/cavi-tv.m3u8
+#EXTINF:-1 tvg-id="CBC.eg" tvg-name="CBC" tvg-logo="" group-title="African & Caribbean",CBC
+http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8
+#EXTINF:-1 tvg-id="CBCDrama.eg" tvg-name="CBC Drama" tvg-logo="" group-title="African & Caribbean",CBC Drama
+http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8
+#EXTINF:-1 tvg-id="CBCSofra.eg" tvg-name="CBC Sofra" tvg-logo="" group-title="African & Caribbean",CBC Sofra
+http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8
 #EXTINF:-1 tvg-id="CBCTV8.bb" tvg-name="CBC TV8" tvg-logo="" group-title="African & Caribbean",CBC TV8
 https://1740288887.rsc.cdn77.org/1740288887/index.m3u8
 #EXTINF:-1 tvg-id="CBNGospel.vg" tvg-name="CBN Gospel" tvg-logo="" group-title="African & Caribbean",CBN Gospel
@@ -351,6 +359,10 @@ https://kali.vdopanel.com:3788/hybrid/play.m3u8
 https://mistserver.evi-tv.com/hls/evi_tv_live/index.m3u8
 #EXTINF:-1 tvg-id="ExploitsTV.ci" tvg-name="Exploits TV" tvg-logo="" group-title="African & Caribbean",Exploits TV
 https://stream.berosat.live/hls/exploits-tv/exploits-tv.m3u8
+#EXTINF:-1 tvg-id="ExtraLive.eg" tvg-name="Extra Live" tvg-logo="" group-title="African & Caribbean",Extra Live
+http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8
+#EXTINF:-1 tvg-id="ExtraNews.eg" tvg-name="Extra News" tvg-logo="" group-title="African & Caribbean",Extra News
+http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8
 #EXTINF:-1 tvg-id="FaithAfrica.za" tvg-name="Faith Africa" tvg-logo="" group-title="African & Caribbean",Faith Africa
 https://faithnow-hls.secdn.net/faithnow-holland-channel/play/FaithAfrica.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="FaithAfrica.za" tvg-name="Faith Africa" tvg-logo="" group-title="African & Caribbean",Faith Africa
@@ -436,7 +448,7 @@ https://videodelivery.net/dfbdca87f2a6291aa4fdc8fe3290769b/manifest/video.m3u8
 #EXTINF:-1 tvg-id="HudaTV.eg" tvg-name="Huda TV" tvg-logo="" group-title="African & Caribbean",Huda TV
 https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8
 #EXTINF:-1 tvg-id="HyaTV.eg" tvg-name="Hya TV" tvg-logo="" group-title="African & Caribbean",Hya TV
-https://freem3u.xyz/api/live/play.m3u8?vid=187
+http://edge01.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8
 #EXTINF:-1 tvg-id="HypeRadioTV.cw" tvg-name="Hype Radio TV" tvg-logo="" group-title="African & Caribbean",Hype Radio TV
 https://stream.hyperadio.nl/tv/master.m3u8
 #EXTINF:-1 tvg-id="IBMSoulTV.gn" tvg-name="IBM Soul TV" tvg-logo="" group-title="African & Caribbean",IBM Soul TV
