@@ -15,11 +15,9 @@ channel_id,call_sign,display_name,reason
 12TVParma.it,,12 TV Parma,no EPG source lists this channel id or call sign
 12tvAlicante.es,,12tv Alicante,no EPG source lists this channel id or call sign
 13C.cl,,13C,no EPG source lists this channel id or call sign
-13E.cl,,13E,no EPG source lists this channel id or call sign
 13Festival.cl,,13 Festival,no EPG source lists this channel id or call sign
 13Humor.cl,,13 Humor,no EPG source lists this channel id or call sign
 13Kids.cl,,13 Kids,no EPG source lists this channel id or call sign
-13P.cl,,13P,no EPG source lists this channel id or call sign
 13Realities.cl,,13 Realities,no EPG source lists this channel id or call sign
 13SiamThai.th,,13 Siam Thai,no EPG source lists this channel id or call sign
 13T.cl,,13T,no EPG source lists this channel id or call sign
@@ -235,7 +233,6 @@ ADBTV.pt,,ADB TV,no EPG source lists this channel id or call sign
 ADN40.mx,,ADN 40,no EPG source lists this channel id or call sign
 ADNTV.cl,,ADN TV,no EPG source lists this channel id or call sign
 ADNTVPlus.fr,,ADN TV+,no EPG source lists this channel id or call sign
-ADOTV.bj,,ADO TV,no EPG source lists this channel id or call sign
 AELatinAmerica.us,,A&E Latin America,no EPG source lists this channel id or call sign
 AERadioTV.cl,,AE Radio TV,no EPG source lists this channel id or call sign
 AFBTVKupang.id,,AFBTV Kupang,no EPG source lists this channel id or call sign
@@ -244,7 +241,6 @@ AFTV.us,,AFTV,no EPG source lists this channel id or call sign
 AFV.us,,AFV,no EPG source lists this channel id or call sign
 AGRFMTV.py,,AGR FM TV,no EPG source lists this channel id or call sign
 AHaber.tr,,A Haber,no EPG source lists this channel id or call sign
-AIONTV.do,,AION TV,no EPG source lists this channel id or call sign
 AISTTV.ru,,AIST TV,no EPG source lists this channel id or call sign
 AJNetNews.in,,AJ Net News,no EPG source lists this channel id or call sign
 AKCTV.us,,AKC TV,no EPG source lists this channel id or call sign
@@ -518,6 +514,7 @@ AlArabiyaPrograms.ae,,Al Arabiya Programs,no EPG source lists this channel id or
 AlArabyTV.qa,,Al Araby TV,no EPG source lists this channel id or call sign
 AlArabyTV2.qa,,Al Araby TV 2,no EPG source lists this channel id or call sign
 AlBahjahTV.id,,Al-Bahjah TV,no EPG source lists this channel id or call sign
+AlBawadiTV.kw,,Al-Bawadi TV,no EPG source lists this channel id or call sign
 AlEkhbariya.sa,,Al Ekhbariya,no EPG source lists this channel id or call sign
 AlFadyTV.us,,Al-Fady TV,no EPG source lists this channel id or call sign
 AlGhadTV.eg,,Al Ghad TV,no EPG source lists this channel id or call sign
@@ -554,6 +551,7 @@ AlMasriyah.eg,,Al Masriyah,no EPG source lists this channel id or call sign
 AlMayadeenTV.lb,,Al Mayadeen TV,no EPG source lists this channel id or call sign
 AlNaeemTV.iq,,Al-Naeem TV,no EPG source lists this channel id or call sign
 AlNajahNews.ps,,Al Najah News,no EPG source lists this channel id or call sign
+AlQaheraNews.eg,,Al Qahera News,no EPG source lists this channel id or call sign
 AlQamarTV.ae,,Al Qamar TV,no EPG source lists this channel id or call sign
 AlQuranAlKareemTV.sa,,Al Quran Al Kareem TV,no EPG source lists this channel id or call sign
 AlRafidainTV.tr,,Al-Rafidain TV,no EPG source lists this channel id or call sign
@@ -562,6 +560,7 @@ AlRayyanOldTV.qa,,Al Rayyan Old TV,no EPG source lists this channel id or call s
 AlRayyanTV.qa,,Al Rayyan TV,no EPG source lists this channel id or call sign
 AlResalah.sa,,Al Resalah,no EPG source lists this channel id or call sign
 AlRiyadhRadio.sa,,Al Riyadh Radio,no EPG source lists this channel id or call sign
+AlSafwa.ae,,Al Safwa,no EPG source lists this channel id or call sign
 AlSahatTV.ye,,Al-Sahat TV,no EPG source lists this channel id or call sign
 AlSaudiya.sa,,Al Saudiya,no EPG source lists this channel id or call sign
 AlSaudiyaAlaan.sa,,Al Saudiya Alaan,no EPG source lists this channel id or call sign
@@ -628,6 +627,7 @@ AlkassNine.qa,,Alkass Nine,no EPG source lists this channel id or call sign
 AlkassOne.qa,,Alkass One,no EPG source lists this channel id or call sign
 AlkassSHOOF.qa,,Alkass SHOOF,no EPG source lists this channel id or call sign
 AlkassSHOOF2.qa,,Alkass SHOOF 2,no EPG source lists this channel id or call sign
+AlkassSHOOF3.qa,,Alkass SHOOF 3,no EPG source lists this channel id or call sign
 AlkassSeven.qa,,Alkass Seven,no EPG source lists this channel id or call sign
 AlkassSix.qa,,Alkass Six,no EPG source lists this channel id or call sign
 AlkassTen.qa,,Alkass Ten,no EPG source lists this channel id or call sign
@@ -651,9 +651,11 @@ AlphaDigital.ug,,Alpha Digital,no EPG source lists this channel id or call sign
 AlphaTV.gr,,Alpha TV,no EPG source lists this channel id or call sign
 AlpoTV.al,,Alpo TV,no EPG source lists this channel id or call sign
 Alquran.iq,,Alquran,no EPG source lists this channel id or call sign
+AlraiTV.kw,,Alrai TV,no EPG source lists this channel id or call sign
 AlrightTV.in,,Alright! TV,no EPG source lists this channel id or call sign
 AlsaciasTelevision.hn,,Alsacias Television,no EPG source lists this channel id or call sign
 Alsat.mk,,Alsat,no EPG source lists this channel id or call sign
+AlshahedTV.kw,,Alshahed TV,no EPG source lists this channel id or call sign
 AltMediaTV.py,,Alt Media TV,no EPG source lists this channel id or call sign
 AltaghierTV.jo,,Altaghier TV,no EPG source lists this channel id or call sign
 AltantoTV.do,,Altanto TV,no EPG source lists this channel id or call sign
@@ -821,6 +823,8 @@ Arryadia.ma,,Arryadia,no EPG source lists this channel id or call sign
 Arte1.br,,Arte 1,no EPG source lists this channel id or call sign
 ArubaTV.aw,,Aruba.TV,no EPG source lists this channel id or call sign
 ArubaTVPlus.aw,,ArubaTV +,no EPG source lists this channel id or call sign
+ArutzHaKochavim.il,,Arutz HaKochavim,no EPG source lists this channel id or call sign
+ArutzHaTeva.il,,Arutz HaTeva,no EPG source lists this channel id or call sign
 ArutzHaYeladim.il,,Arutz HaYeladim,no EPG source lists this channel id or call sign
 ArvanTV.ir,,Arvan TV,no EPG source lists this channel id or call sign
 AryenTV.se,,Aryen TV,no EPG source lists this channel id or call sign
@@ -873,6 +877,7 @@ Atlas.us,,Atlas,no EPG source lists this channel id or call sign
 AtomicAcademyTV.ro,,Atomic Academy TV,no EPG source lists this channel id or call sign
 AtomicTV.ro,,Atomic TV,no EPG source lists this channel id or call sign
 AtrakTV.ir,,Atrak TV,no EPG source lists this channel id or call sign
+Atrescine.es,,Atrescine,no EPG source lists this channel id or call sign
 AtreseriesInternacional.es,,Atreseries Internacional,no EPG source lists this channel id or call sign
 AtrinaTV.ir,,Atrina TV,no EPG source lists this channel id or call sign
 Atyray.kz,,Atyray,no EPG source lists this channel id or call sign
@@ -1126,7 +1131,6 @@ Bandamax.mx,,Bandamax,no EPG source lists this channel id or call sign
 BandungTV.id,,Bandung TV,no EPG source lists this channel id or call sign
 BanglaJago.in,,Bangla Jago,no EPG source lists this channel id or call sign
 BanglaVision.bd,,Bangla Vision,no EPG source lists this channel id or call sign
-BaniVision.do,,Bani Vision,no EPG source lists this channel id or call sign
 BanjarTV.id,,Banjar TV,no EPG source lists this channel id or call sign
 BansalNews.in,,Bansal News,no EPG source lists this channel id or call sign
 BantenTV.id,,Banten TV,no EPG source lists this channel id or call sign
@@ -1197,6 +1201,7 @@ BestofTheDrewBarrymoreShow.us,,Best of The Drew Barrymore Show,no EPG source lis
 Beteve.es,,Beteve,no EPG source lists this channel id or call sign
 BethelColombia.co,,Bethel Colombia,no EPG source lists this channel id or call sign
 BethelTV.pe,,Bethel TV,no EPG source lists this channel id or call sign
+BetisTV.es,,Betis TV,no EPG source lists this channel id or call sign
 BetterHealthTV.us,,Better Health TV,no EPG source lists this channel id or call sign
 BetterLifeNatureChannel.us,,Better Life Nature Channel,no EPG source lists this channel id or call sign
 BetterLifeTV.us,,Better Life TV,no EPG source lists this channel id or call sign
@@ -1349,6 +1354,9 @@ CANTV36.us,,CAN TV36,no EPG source lists this channel id or call sign
 CAtv.pr,,CAtv,no EPG source lists this channel id or call sign
 CBBC.uk,,CBBC,no EPG source lists this channel id or call sign
 CBC.az,,CBC,no EPG source lists this channel id or call sign
+CBC.eg,,CBC,no EPG source lists this channel id or call sign
+CBCDrama.eg,,CBC Drama,no EPG source lists this channel id or call sign
+CBCSofra.eg,,CBC Sofra,no EPG source lists this channel id or call sign
 CBCSport.az,,CBC Sport,no EPG source lists this channel id or call sign
 CBCTV8.bb,,CBC TV8,no EPG source lists this channel id or call sign
 CBCTelevision.ca,,CBC Television,no EPG source lists this channel id or call sign
@@ -1615,7 +1623,6 @@ Canal14ValleAltoTelevision.bo,,Canal 14 Valle Alto Television,no EPG source list
 Canal15.ni,,Canal 15,no EPG source lists this channel id or call sign
 Canal15ElZamorano.sv,,Canal 15 El Zamorano,no EPG source lists this channel id or call sign
 Canal15Teleor.bo,,Canal 15 Teleor,no EPG source lists this channel id or call sign
-Canal17RTVD.do,,Canal 17 RTVD,no EPG source lists this channel id or call sign
 Canal1Nuble.cl,,Canal 1 Nuble,no EPG source lists this channel id or call sign
 Canal2.cr,,Canal 2,no EPG source lists this channel id or call sign
 Canal2.sv,,Canal 2,no EPG source lists this channel id or call sign
@@ -1721,6 +1728,7 @@ Canal9.ch,,Canal 9,no EPG source lists this channel id or call sign
 Canal9.dk,,Canal 9,no EPG source lists this channel id or call sign
 Canal99Miramar.ar,,Canal 99 Miramar,no EPG source lists this channel id or call sign
 Canal9BioBioTelevision.cl,,Canal 9 Bio-Bio Television,no EPG source lists this channel id or call sign
+Canal9CongresodelaRepublica.gt,,Canal 9 Congreso de la Republica,no EPG source lists this channel id or call sign
 Canal9Cosespu.co,,Canal 9 Cosespu,no EPG source lists this channel id or call sign
 Canal9Link.ar,,Canal 9 Link,no EPG source lists this channel id or call sign
 Canal9Litoral.ar,,Canal 9 Litoral,no EPG source lists this channel id or call sign
@@ -2117,7 +2125,6 @@ ClaroCinema.mx,,Claro Cinema,no EPG source lists this channel id or call sign
 ClaroMusicaTV.co,,Claro Musica TV,no EPG source lists this channel id or call sign
 ClaroSports.mx,,Claro Sports,no EPG source lists this channel id or call sign
 ClaroTelevisionDominicana.do,,Claro Television Dominicana,no EPG source lists this channel id or call sign
-ClaroVisionTV.do,,Claro Vision TV,no EPG source lists this channel id or call sign
 ClassCNBC.it,,Class CNBC,no EPG source lists this channel id or call sign
 ClassTVModa.it,,Class TV Moda,no EPG source lists this channel id or call sign
 ClassicArtsShowcase.us,,Classic Arts Showcase,no EPG source lists this channel id or call sign
@@ -2200,7 +2207,6 @@ CoolTV.hu,,Cool TV,no EPG source lists this channel id or call sign
 CoolTV.mk,,Cool TV,no EPG source lists this channel id or call sign
 Cooperativa.cl,,Cooperativa,no EPG source lists this channel id or call sign
 CopticTV.eg,,Coptic TV,no EPG source lists this channel id or call sign
-Coral39.do,,Coral 39,no EPG source lists this channel id or call sign
 CoralTV.bo,,Coral TV,no EPG source lists this channel id or call sign
 CorazonTV.pa,,Corazon TV,no EPG source lists this channel id or call sign
 CorfuChannel.gr,,Corfu Channel,no EPG source lists this channel id or call sign
@@ -2412,7 +2418,6 @@ DeepHouseDistrict.nl,,Deep House District,no EPG source lists this channel id or
 DegaTV.us,,Dega TV,no EPG source lists this channel id or call sign
 DejTV.ir,,Dej TV,no EPG source lists this channel id or call sign
 DejatedeHistoriasTV.es,,Dejate de Historias TV,no EPG source lists this channel id or call sign
-DelPuebloTV.do,,Del Pueblo TV,no EPG source lists this channel id or call sign
 DelReyTV.py,,Del Rey TV,no EPG source lists this channel id or call sign
 DelfiTV.lt,,Delfi TV,no EPG source lists this channel id or call sign
 DellaTV.it,,DellaTV,no EPG source lists this channel id or call sign
@@ -2503,6 +2508,7 @@ DiscoveryChannel.uk,,Discovery Channel,no EPG source lists this channel id or ca
 DiscoveryChannelLatinAmerica.us,,Discovery Channel Latin America,no EPG source lists this channel id or call sign
 DiscoveryChannelMiddleEastAfrica.us,,Discovery Channel Middle East & Africa,no EPG source lists this channel id or call sign
 DiscoveryChannelSoutheastAsia.sg,,Discovery Channel Southeast Asia,no EPG source lists this channel id or call sign
+DiscoveryFamilyMiddleEast.us,,Discovery Family Middle East,no EPG source lists this channel id or call sign
 DiscoveryHomeHealthLatinAmerica.mx,,Discovery Home & Health Latin America,no EPG source lists this channel id or call sign
 DiscoveryKidsLatinAmerica.us,,Discovery Kids Latin America,no EPG source lists this channel id or call sign
 DiscoveryScienceLatinAmerica.us,,Discovery Science Latin America,no EPG source lists this channel id or call sign
@@ -2909,6 +2915,8 @@ ExpresionTV.gt,,Expresion TV,no EPG source lists this channel id or call sign
 ExpressEntertainment.pk,,Express Entertainment,no EPG source lists this channel id or call sign
 ExpressenTV.se,,Expressen TV,no EPG source lists this channel id or call sign
 Extra86TV.do,,Extra 86 TV,no EPG source lists this channel id or call sign
+ExtraLive.eg,,Extra Live,no EPG source lists this channel id or call sign
+ExtraNews.eg,,Extra News,no EPG source lists this channel id or call sign
 ExtraProNews.gr,,Extra ProNews,no EPG source lists this channel id or call sign
 ExtremaKidsTV.cr,,Extrema Kids TV,no EPG source lists this channel id or call sign
 ExtremaTV.cr,,Extrema TV,no EPG source lists this channel id or call sign
@@ -3094,8 +3102,24 @@ FrecuenciaAmazonica.pe,,Frecuencia Amazonica,no EPG source lists this channel id
 FrecuenciaFTV.co,,Frecuencia F TV,no EPG source lists this channel id or call sign
 FreeSpeechTV.us,,Free Speech TV,no EPG source lists this channel id or call sign
 FreeStuff.us,,Free Stuff,no EPG source lists this channel id or call sign
+FreeTVComedy.il,,FreeTV Comedy,no EPG source lists this channel id or call sign
+FreeTVComedy2.il,,FreeTV Comedy 2,no EPG source lists this channel id or call sign
+FreeTVDoco.il,,FreeTV Doco,no EPG source lists this channel id or call sign
+FreeTVDrama.il,,FreeTV Drama,no EPG source lists this channel id or call sign
+FreeTVFood.il,,FreeTV Food,no EPG source lists this channel id or call sign
+FreeTVLifestyle.il,,FreeTV Lifestyle,no EPG source lists this channel id or call sign
 FreeTVMovies10Stars.il,,FreeTV Movies 10 Stars,no EPG source lists this channel id or call sign
+FreeTVMoviesAction.il,,FreeTV Movies Action,no EPG source lists this channel id or call sign
+FreeTVMoviesComedy.il,,FreeTV Movies Comedy,no EPG source lists this channel id or call sign
+FreeTVMoviesDrama.il,,FreeTV Movies Drama,no EPG source lists this channel id or call sign
+FreeTVMoviesFamily.il,,FreeTV Movies Family,no EPG source lists this channel id or call sign
 FreeTVMoviesFeelGood.il,,FreeTV Movies Feel Good,no EPG source lists this channel id or call sign
+FreeTVMoviesHorror.il,,FreeTV Movies Horror,no EPG source lists this channel id or call sign
+FreeTVMoviesIsraeli.il,,FreeTV Movies Israeli,no EPG source lists this channel id or call sign
+FreeTVMoviesRomantic.il,,FreeTV Movies Romantic,no EPG source lists this channel id or call sign
+FreeTVMoviesThriller.il,,FreeTV Movies Thriller,no EPG source lists this channel id or call sign
+FreeTVMusic.il,,FreeTV Music,no EPG source lists this channel id or call sign
+FreeTVSeriesGlobal.il,,FreeTV Series Global,no EPG source lists this channel id or call sign
 FreebieTV.us,,Freebie TV,no EPG source lists this channel id or call sign
 FreshNews.kh,,Fresh News,no EPG source lists this channel id or call sign
 Friday.ru,,Friday!,no EPG source lists this channel id or call sign
@@ -3339,7 +3363,6 @@ HBOAsia.sg,,HBO Asia,no EPG source lists this channel id or call sign
 HBOCentralEurope.hu,,HBO Central Europe,no EPG source lists this channel id or call sign
 HBOFamily.br,,HBO Family,no EPG source lists this channel id or call sign
 HBOFamilyLatinAmerica.us,,HBO Family Latin America,no EPG source lists this channel id or call sign
-HBOHits.us,,HBO Hits,no EPG source lists this channel id or call sign
 HBOLatinAmerica.us,,HBO Latin America,no EPG source lists this channel id or call sign
 HBOMundi.br,,HBO Mundi,no EPG source lists this channel id or call sign
 HBOMundiLatinAmerica.us,,HBO Mundi Latin America,no EPG source lists this channel id or call sign
@@ -4236,7 +4259,6 @@ La8Mediterraneo.es,,La 8 Mediterraneo,no EPG source lists this channel id or cal
 La981TV.hn,,La 98.1 TV,no EPG source lists this channel id or call sign
 LaCNews24.it,,LaC News 24,no EPG source lists this channel id or call sign
 LaCTV.it,,La C TV,no EPG source lists this channel id or call sign
-LaCaletaTV.do,,La Caleta TV,no EPG source lists this channel id or call sign
 LaChilenaTV.cl,,La Chilena TV,no EPG source lists this channel id or call sign
 LaClave.cl,,La Clave,no EPG source lists this channel id or call sign
 LaComarcaTV.cl,,La Comarca TV,no EPG source lists this channel id or call sign
@@ -4261,7 +4283,6 @@ LaReinaTV.do,,La Reina TV,no EPG source lists this channel id or call sign
 LaRosadeGuadalupe.us,,La Rosa de Guadalupe,no EPG source lists this channel id or call sign
 LaRutaTV.do,,La Ruta TV,no EPG source lists this channel id or call sign
 LaSeptima.es,,La Septima,no EPG source lists this channel id or call sign
-LaSultanadelEsteTV.do,,La Sultana del Este TV,no EPG source lists this channel id or call sign
 LaTR3Marsala.it,,La TR3 Marsala,no EPG source lists this channel id or call sign
 LaTele.pe,,La Tele,no EPG source lists this channel id or call sign
 LaTeleTuya.ve,,La Tele Tuya,no EPG source lists this channel id or call sign
@@ -4270,7 +4291,6 @@ LaTop1077.hn,,La Top 107.7,no EPG source lists this channel id or call sign
 LaTremendaTV.pe,,La Tremenda TV,no EPG source lists this channel id or call sign
 LaVozdeJesusHD.do,,La Voz de Jesus HD,no EPG source lists this channel id or call sign
 LaVozdeMaria.do,,La Voz de Maria,no EPG source lists this channel id or call sign
-LaVozdelTropico.do,,La Voz del Tropico,no EPG source lists this channel id or call sign
 LaX.pr,,La-X,no EPG source lists this channel id or call sign
 LaXitosaPanama.pa,,LaXitosa Panama,no EPG source lists this channel id or call sign
 LabbaykTV.ir,,LabbaykTV,no EPG source lists this channel id or call sign
@@ -4426,7 +4446,6 @@ Lugansk24.ua,,Lugansk 24,no EPG source lists this channel id or call sign
 Luksusfaelden.se,,Luksusfaelden,no EPG source lists this channel id or call sign
 Luksusfellen.se,,Luksusfellen,no EPG source lists this channel id or call sign
 LuksusfellenSverige.se,,Luksusfellen Sverige,no EPG source lists this channel id or call sign
-LunaTVCanal53.do,,Luna TV Canal 53,no EPG source lists this channel id or call sign
 LuxTV.ua,,Lux TV,no EPG source lists this channel id or call sign
 LuxeTV.lu,,Luxe TV,no EPG source lists this channel id or call sign
 LuxeTVMongolia.mn,,Luxe TV Mongolia,no EPG source lists this channel id or call sign
@@ -4516,6 +4535,7 @@ MHZ.ca,,MHZ,no EPG source lists this channel id or call sign
 MINFAVTV.pa,,MINFAV TV,no EPG source lists this channel id or call sign
 MISATV.ro,,MISA TV,no EPG source lists this channel id or call sign
 MITurnoTV.do,,MI Turno TV,no EPG source lists this channel id or call sign
+MIXIATV.es,,MIXIA TV,no EPG source lists this channel id or call sign
 MKKWebTV.br,,MKK Web TV,no EPG source lists this channel id or call sign
 MKSix.in,,MK Six,no EPG source lists this channel id or call sign
 ML5TV.nl,,ML5 TV,no EPG source lists this channel id or call sign
@@ -4710,7 +4730,6 @@ MarjaeyatTVPersian.iq,,Marjaeyat TV Persian,no EPG source lists this channel id 
 MarkaTV.do,,Marka TV,no EPG source lists this channel id or call sign
 MarkizaPlus1.sk,,Markiza +1,no EPG source lists this channel id or call sign
 MarkizaTNLive.sk,,Markiza TN Live,no EPG source lists this channel id or call sign
-MarlaVision.do,,Marla Vision,no EPG source lists this channel id or call sign
 MarqueeSportsNetwork.us,,Marquee Sports Network,no EPG source lists this channel id or call sign
 MarriedwithChildren.us,,Married with Children,no EPG source lists this channel id or call sign
 MarsellaTV.co,,Marsella TV,no EPG source lists this channel id or call sign
@@ -4939,7 +4958,6 @@ MonteMaria.mx,,Monte Maria,no EPG source lists this channel id or call sign
 MontecristiDigital8.do,,Montecristi Digital 8,no EPG source lists this channel id or call sign
 MonterricoTV.pe,,Monterrico TV,no EPG source lists this channel id or call sign
 MontgomeryChannel.us,,Montgomery Channel,no EPG source lists this channel id or call sign
-MontonesTV.do,,Montones TV,no EPG source lists this channel id or call sign
 MontrealGreekTV.ca,,Montreal Greek TV,no EPG source lists this channel id or call sign
 MonumentalTV.py,,Monumental TV,no EPG source lists this channel id or call sign
 MoonTV.in,,Moon TV,no EPG source lists this channel id or call sign
@@ -5020,6 +5038,7 @@ MusicChannel.ro,,Music Channel,no EPG source lists this channel id or call sign
 MusicIL.il,,Music IL,no EPG source lists this channel id or call sign
 MusicIndia.in,,Music India,no EPG source lists this channel id or call sign
 MusicInformationChannel.id,,Music Information Channel,no EPG source lists this channel id or call sign
+MusicPlusTV.hu,,MusicPlus TV,no EPG source lists this channel id or call sign
 MusicTVGranada.es,,Music TV Granada,no EPG source lists this channel id or call sign
 MusicTop.ar,,MusicTop,no EPG source lists this channel id or call sign
 MuslimNetworkTV.us,,Muslim Network TV,no EPG source lists this channel id or call sign
@@ -5472,7 +5491,6 @@ NowaTV.pl,,Nowa TV,no EPG source lists this channel id or call sign
 NuViewTV.za,,NuView TV,no EPG source lists this channel id or call sign
 NuestraImagenTV.gt,,Nuestra Imagen TV,no EPG source lists this channel id or call sign
 NuestraTeleInternacional.co,,Nuestra Tele Internacional,no EPG source lists this channel id or call sign
-NuevaVision14.do,,Nueva Vision 14,no EPG source lists this channel id or call sign
 NueveTV.mx,,Nueve TV,no EPG source lists this channel id or call sign
 NuevoTiempo.br,,Nuevo Tiempo,no EPG source lists this channel id or call sign
 NuevoTiempoTV.cl,,Nuevo Tiempo TV,no EPG source lists this channel id or call sign
@@ -5550,6 +5568,7 @@ OSNMoviesAction.ae,,OSN Movies Action,no EPG source lists this channel id or cal
 OSNMoviesHollywood.ae,,OSN Movies Hollywood,no EPG source lists this channel id or call sign
 OSNSeriesPrime.ae,,OSN Series Prime,no EPG source lists this channel id or call sign
 OSNShowcase.ae,,OSN Showcase,no EPG source lists this channel id or call sign
+OSNShowcaseClassics.ae,,OSN Showcase Classics,no EPG source lists this channel id or call sign
 OSNYahala.ae,,OSN Yahala,no EPG source lists this channel id or call sign
 OSNYahalaBilArabi.ae,,OSN Yahala Bil Arabi,no EPG source lists this channel id or call sign
 OTR.ru,,OTR,no EPG source lists this channel id or call sign
@@ -5696,7 +5715,6 @@ Outlaw.us,,Outlaw,no EPG source lists this channel id or call sign
 OvacionTV.pe,,Ovacion TV,no EPG source lists this channel id or call sign
 OvercomersTV.us,,Overcomers TV,no EPG source lists this channel id or call sign
 OviedoTV.py,,Oviedo TV,no EPG source lists this channel id or call sign
-OxiTV.do,,OxiTV,no EPG source lists this channel id or call sign
 OxigenoTV.ve,,Oxigeno TV,no EPG source lists this channel id or call sign
 OxygenMusic.hu,,Oxygen Music,no EPG source lists this channel id or call sign
 OzdiVarosiTV.hu,,Ozdi Varosi TV,no EPG source lists this channel id or call sign
@@ -6366,7 +6384,6 @@ RTVZenica.ba,,RTV Zenica,no EPG source lists this channel id or call sign
 RTVZulthe.nl,,RTV Zulthe,no EPG source lists this channel id or call sign
 RTVi.ru,,RTVi,no EPG source lists this channel id or call sign
 RTViUS.us,,RTVi US,no EPG source lists this channel id or call sign
-RTelevision.do,,R Television,no EPG source lists this channel id or call sign
 RTenEspanol.ru,,RT en Espanol,no EPG source lists this channel id or call sign
 RUTCTV.kr,,RUTC TV,no EPG source lists this channel id or call sign
 RUTV.ru,,RU.TV,no EPG source lists this channel id or call sign
@@ -7433,6 +7450,7 @@ StingrayJukeboxOldies.ca,,Stingray Jukebox Oldies,no EPG source lists this chann
 StingrayRememberthe80s.ca,,Stingray Remember the 80s,no EPG source lists this channel id or call sign
 StingrayRockAlternative.ca,,Stingray Rock Alternative,no EPG source lists this channel id or call sign
 StingrayRomanceLatino.ca,,Stingray Romance Latino,no EPG source lists this channel id or call sign
+StingrayStargaze.ca,,Stingray Stargaze,no EPG source lists this channel id or call sign
 StingrayTikTokRadio.ca,,Stingray TikTok Radio,no EPG source lists this channel id or call sign
 StingrayTodaysLatinPop.ca,,Stingray Today's Latin Pop,no EPG source lists this channel id or call sign
 StingrayiConcerts.ca,,Stingray iConcerts,no EPG source lists this channel id or call sign
@@ -7604,6 +7622,7 @@ TBNUK.uk,,TBN UK,no EPG source lists this channel id or call sign
 TBNUkraine.us,,TBN Ukraine,no EPG source lists this channel id or call sign
 TBSTV.kr,,TBS TV,no EPG source lists this channel id or call sign
 TCM10HD.br,,TCM 10 HD,no EPG source lists this channel id or call sign
+TCMCinema.fr,,TCM Cinema,no EPG source lists this channel id or call sign
 TCMLatinAmerica.us,,TCM Latin America,no EPG source lists this channel id or call sign
 TCMMiddleEast.us,,TCM Middle East,no EPG source lists this channel id or call sign
 TCT.us,,TCT,no EPG source lists this channel id or call sign
@@ -7676,7 +7695,6 @@ TNTKidsTV.ba,,TNT Kids TV,no EPG source lists this channel id or call sign
 TNTLatinAmerica.us,,TNT Latin America,no EPG source lists this channel id or call sign
 TNTNovelas.us,,TNT Novelas,no EPG source lists this channel id or call sign
 TNTSeriesLatinAmerica.us,,TNT Series Latin America,no EPG source lists this channel id or call sign
-TNTSports.ar,,TNT Sports,no EPG source lists this channel id or call sign
 TNTSports.cl,,TNT Sports,no EPG source lists this channel id or call sign
 TNTSportsPremium.cl,,TNT Sports Premium,no EPG source lists this channel id or call sign
 TNVPlanet.ru,,TNV-Planet,no EPG source lists this channel id or call sign
@@ -8381,7 +8399,6 @@ Tele7music.ro,,Tele7music,no EPG source lists this channel id or call sign
 TeleAbruzzo.it,,Tele Abruzzo,no EPG source lists this channel id or call sign
 TeleAmiga.co,,Tele Amiga,no EPG source lists this channel id or call sign
 TeleAndes.co,,TeleAndes,no EPG source lists this channel id or call sign
-TeleAntillas.do,,Tele Antillas,no EPG source lists this channel id or call sign
 TeleAragua.ve,,TeleAragua,no EPG source lists this channel id or call sign
 TeleArena.it,,TeleArena,no EPG source lists this channel id or call sign
 TeleAzul.do,,Tele Azul,no EPG source lists this channel id or call sign
@@ -8492,7 +8509,6 @@ TelefeSalta.ar,,Telefe Salta,no EPG source lists this channel id or call sign
 TelefeTucuman.ar,,Telefe Tucuman,no EPG source lists this channel id or call sign
 Telefoggia.it,,Telefoggia,no EPG source lists this channel id or call sign
 Telefriuli.it,,Telefriuli,no EPG source lists this channel id or call sign
-Telefuturo.do,,Telefuturo,no EPG source lists this channel id or call sign
 Telefuturo.py,,Telefuturo,no EPG source lists this channel id or call sign
 Teleganes.es,,Teleganes,no EPG source lists this channel id or call sign
 Telegela647.it,,Telegela 647,no EPG source lists this channel id or call sign
@@ -8517,7 +8533,6 @@ Telemax.do,,Telemax,no EPG source lists this channel id or call sign
 Telemax.gt,,Telemax,no EPG source lists this channel id or call sign
 Telemax.mx,,Telemax,no EPG source lists this channel id or call sign
 Telemedellin.co,,Telemedellin,no EPG source lists this channel id or call sign
-TelemediosCanal8.do,,Telemedios Canal 8,no EPG source lists this channel id or call sign
 Telemetro.pa,,Telemetro,no EPG source lists this channel id or call sign
 TelemetroTV.do,,Telemetro TV,no EPG source lists this channel id or call sign
 Telemicro.do,,Telemicro,no EPG source lists this channel id or call sign
@@ -8567,7 +8582,6 @@ TeletoonPlus.pl,,Teletoon+,no EPG source lists this channel id or call sign
 Teletricolore.it,,Teletricolore,no EPG source lists this channel id or call sign
 Teletur.do,,Teletur,no EPG source lists this channel id or call sign
 Teleunion.do,,Teleunion,no EPG source lists this channel id or call sign
-Teleuniverso.do,,Teleuniverso,no EPG source lists this channel id or call sign
 Televallo.it,,Televallo,no EPG source lists this channel id or call sign
 Televen.ve,,Televen,no EPG source lists this channel id or call sign
 Telever.do,,Telever,no EPG source lists this channel id or call sign
@@ -8833,7 +8847,6 @@ TurboMixRadioTV.pe,,Turbo Mix Radio TV,no EPG source lists this channel id or ca
 TurboTV.sk,,Turbo TV,no EPG source lists this channel id or call sign
 TurfMovil.cl,,Turf Movil,no EPG source lists this channel id or call sign
 TurismoHD.do,,Turismo HD,no EPG source lists this channel id or call sign
-TurismoRDTV.do,,Turismo RDTV,no EPG source lists this channel id or call sign
 TurismoTravelTV.cl,,Turismo Travel TV,no EPG source lists this channel id or call sign
 TuristikTV.mx,,Turistik TV,no EPG source lists this channel id or call sign
 TurkHaberTV.tr,,TurkHaber TV,no EPG source lists this channel id or call sign
@@ -9392,7 +9405,6 @@ YurimaguasTV.pe,,Yurimaguas TV,no EPG source lists this channel id or call sign
 Yurivision.pe,,Yurivision,no EPG source lists this channel id or call sign
 Yuvelirochka.ru,,Yuvelirochka,no EPG source lists this channel id or call sign
 Z.ua,,Z,no EPG source lists this channel id or call sign
-ZASTV.do,,ZAS TV,no EPG source lists this channel id or call sign
 ZAZ.mx,,ZAZ,no EPG source lists this channel id or call sign
 ZBBhakti.in,,ZB Bhakti,no EPG source lists this channel id or call sign
 ZBCartoon.in,,ZB Cartoon,no EPG source lists this channel id or call sign
@@ -9453,7 +9465,6 @@ ZhejiangSatelliteTV.cn,,Zhejiang Satellite TV,no EPG source lists this channel i
 ZhivayaPlaneta.ru,,Zhivaya Planeta,no EPG source lists this channel id or call sign
 Zhivi.ru,,Zhivi!,no EPG source lists this channel id or call sign
 ZillarBartaNews.in,,ZillarBarta News,no EPG source lists this channel id or call sign
-ZincNombreTV.do,,Zinc Nombre TV,no EPG source lists this channel id or call sign
 ZindagiTV.pk,,Zindagi TV,no EPG source lists this channel id or call sign
 Zingabad.in,,Zingabad,no EPG source lists this channel id or call sign
 ZitataTV.mq,,Zitata TV,no EPG source lists this channel id or call sign
@@ -9485,6 +9496,7 @@ bTVAction.bg,,bTV Action,no EPG source lists this channel id or call sign
 bTVCinema.bg,,bTV Cinema,no EPG source lists this channel id or call sign
 bTVComedy.bg,,bTV Comedy,no EPG source lists this channel id or call sign
 bTVLady.bg,,bTV Lady,no EPG source lists this channel id or call sign
+beIN4K.qa,,beIN 4K,no EPG source lists this channel id or call sign
 beINDrama1.qa,,beIN Drama 1,no EPG source lists this channel id or call sign
 beINGourmet.qa,,beIN Gourmet,no EPG source lists this channel id or call sign
 beINMovies1Premiere.qa,,beIN Movies 1 Premiere,no EPG source lists this channel id or call sign
@@ -9495,8 +9507,11 @@ beINSeries1.qa,,beIN Series 1,no EPG source lists this channel id or call sign
 beINSeries2.qa,,beIN Series 2,no EPG source lists this channel id or call sign
 beINSports.qa,,beIN Sports,no EPG source lists this channel id or call sign
 beINSports1.qa,,beIN Sports 1,no EPG source lists this channel id or call sign
+beINSports1Turk.tr,,beIN Sports 1 Turk,no EPG source lists this channel id or call sign
 beINSports2.qa,,beIN Sports 2,no EPG source lists this channel id or call sign
+beINSports2Turk.tr,,beIN Sports 2 Turk,no EPG source lists this channel id or call sign
 beINSports3.qa,,beIN Sports 3,no EPG source lists this channel id or call sign
+beINSports3Turk.tr,,beIN Sports 3 Turk,no EPG source lists this channel id or call sign
 beINSports4.qa,,beIN Sports 4,no EPG source lists this channel id or call sign
 beINSports5.qa,,beIN Sports 5,no EPG source lists this channel id or call sign
 beINSports6.qa,,beIN Sports 6,no EPG source lists this channel id or call sign
@@ -9508,6 +9523,13 @@ beINSportsEnglish2.qa,,beIN Sports English 2,no EPG source lists this channel id
 beINSportsNews.qa,,beIN Sports News,no EPG source lists this channel id or call sign
 beINSportsXtra1.qa,,beIN Sports Xtra 1,no EPG source lists this channel id or call sign
 beINSportsXtra2.qa,,beIN Sports Xtra 2,no EPG source lists this channel id or call sign
+beINSportsXtra3.qa,,beIN Sports Xtra 3,no EPG source lists this channel id or call sign
+beINSportsXtra4.qa,,beIN Sports Xtra 4,no EPG source lists this channel id or call sign
+beINSportsXtra5.qa,,beIN Sports Xtra 5,no EPG source lists this channel id or call sign
+beINSportsXtra6.qa,,beIN Sports Xtra 6,no EPG source lists this channel id or call sign
+beINSportsXtra7.qa,,beIN Sports Xtra 7,no EPG source lists this channel id or call sign
+beINSportsXtra8.qa,,beIN Sports Xtra 8,no EPG source lists this channel id or call sign
+beINSportsXtra9.qa,,beIN Sports Xtra 9,no EPG source lists this channel id or call sign
 bitMe.mx,,bitMe,no EPG source lists this channel id or call sign
 bitMeLatinAmerica.mx,,bitMe Latin America,no EPG source lists this channel id or call sign
 cLoveworldTV.ng,,cLoveworld TV,no EPG source lists this channel id or call sign
