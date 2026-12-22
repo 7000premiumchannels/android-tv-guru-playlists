@@ -108,8 +108,6 @@ https://fs.uplink.kz/balapan/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="BalapanInternational.kz" tvg-name="Balapan International" tvg-logo="" group-title="Kids & Family",Balapan International
 https://live-3.otcnet.ru/Balapan/index.m3u8
 #EXTINF:-1 tvg-id="BangBang.al" tvg-name="Bang Bang" tvg-logo="" group-title="Kids & Family",Bang Bang
-http://edge01.cdn.omxx.net/live/al/al/unit/bang_bang/index.m3u8
-#EXTINF:-1 tvg-id="BangBang.al" tvg-name="Bang Bang" tvg-logo="" group-title="Kids & Family",Bang Bang
 http://edge02.cdn.omxx.net/live/al/al/unit/bang_bang/index.m3u8
 #EXTINF:-1 tvg-id="Baraem.qa" tvg-name="Baraem" tvg-logo="" group-title="Kids & Family",Baraem
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8
@@ -318,8 +316,6 @@ http://88.212.15.50/live/ct_art_avc_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="Cufo.al" tvg-name="Cufo" tvg-logo="" group-title="Kids & Family",Cufo
 https://digitalb-live.morescreens.com/DAL_1_005/playlist.m3u8?application_id=backoffice1&application_installation_id=1&authority_instance_id=spectar-prd-digitalb&detected_delivery_method=hls&id=DAL_1_005&playlist_template=nginx&profile_id=1&ps=94d0066599d8f74d1c090e93ac4617b6491d3629d2e2d770870fcef1f7effa25b204aa53b3821da5e9e65bee8e94331bcae2cb344d0739ca3a938b4ef2051cc8&subscriber_id=1&token=142cda7d50870275a9ca7988ff001b32ab30709b&uuid=backoffice1&vh=7ab82e63aae8510c6b37ea16da502e54e441a5a1a88bce0c8ed63da99bce948d86253d64ae00424dda8b9c8b6e2cd0f6cd79d8b0a56e10759210cdf4f6761d11&video_id=12498
 #EXTINF:-1 tvg-id="Cufo.al" tvg-name="Cufo" tvg-logo="" group-title="Kids & Family",Cufo
-http://edge01.cdn.omxx.net/live/al/al/unit/cufo/index.m3u8
-#EXTINF:-1 tvg-id="Cufo.al" tvg-name="Cufo" tvg-logo="" group-title="Kids & Family",Cufo
 http://edge02.cdn.omxx.net/live/al/al/unit/cufo/index.m3u8
 #EXTINF:-1 tvg-id="Cula4.ie" tvg-name="Cula4" tvg-logo="" group-title="Kids & Family",Cula4
 http://41.180.140.146:4200/bysid/2106
@@ -376,7 +372,7 @@ https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/dysnee/userg
 #EXTINF:-1 tvg-id="DisneyChannel.ro" tvg-name="Disney Channel" tvg-logo="" group-title="Kids & Family",Disney Channel
 https://galandriel1.thobias11.cfd/dysnee/usergendx0k2rnd.m3u8
 #EXTINF:-1 tvg-id="DisneyChannel.us" tvg-name="Disney Channel" tvg-logo="" group-title="Kids & Family",Disney Channel
-http://edge01.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8
+http://edge02.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelEMEA.uk" tvg-name="Disney Channel EMEA" tvg-logo="" group-title="Kids & Family",Disney Channel EMEA
 http://5.57.74.130/Disney/index.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelScandinavia.uk" tvg-name="Disney Channel Scandinavia" tvg-logo="" group-title="Kids & Family",Disney Channel Scandinavia
@@ -399,12 +395,14 @@ https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/disjr/usergend
 https://atlantida1.aquax1.cfd/disjr/usergendxvoq4rnd.m3u8
 #EXTINF:-1 tvg-id="DisneyJunior.us" tvg-name="Disney Junior" tvg-logo="" group-title="Kids & Family",Disney Junior
 http://212.5.144.156/disneyjr/index.m3u8
+#EXTINF:-1 tvg-id="DisneyJunior.us" tvg-name="Disney Junior" tvg-logo="" group-title="Kids & Family",Disney Junior
+http://edge02.cdn.omxx.net/live/en/us/unit/disney_junior/index.m3u8
 #EXTINF:-1 tvg-id="DisneyTV.de" tvg-name="Disney TV" tvg-logo="" group-title="Kids & Family",Disney TV
 https://wer.hopslan.com/disneyX/index.m3u8
 #EXTINF:-1 tvg-id="DisneyXD.pl" tvg-name="Disney XD" tvg-logo="" group-title="Kids & Family",Disney XD
 http://185.227.34.179:8080/disney-xd/index.m3u8
 #EXTINF:-1 tvg-id="DisneyXD.us" tvg-name="Disney XD" tvg-logo="" group-title="Kids & Family",Disney XD
-http://edge01.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8
+http://edge02.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8
 #EXTINF:-1 tvg-id="DoraTV.us" tvg-name="Dora TV" tvg-logo="" group-title="Kids & Family",Dora TV
 https://jmp2.uk/plu-62e951258a26d40007b3034c.m3u8
 #EXTINF:-1 tvg-id="DoveChannel.us" tvg-name="Dove Channel" tvg-logo="" group-title="Kids & Family",Dove Channel
@@ -419,6 +417,8 @@ https://linear-896.frequency.stream/dist/xumo/896/hls/master/playlist.m3u8
 https://drlive03hls.akamaized.net/hls/live/2014190/drlive03/master.m3u8
 #EXTINF:-1 tvg-id="DrakeJosh.de" tvg-name="Drake & Josh" tvg-logo="" group-title="Kids & Family",Drake & Josh
 https://jmp2.uk/plu-65a67c494a10d800085cab06.m3u8
+#EXTINF:-1 tvg-id="DuckTV.ro" tvg-name="Duck TV" tvg-logo="" group-title="Kids & Family",Duck TV
+http://91.235.165.117:8002/play/a014/index.m3u8
 #EXTINF:-1 tvg-id="ducktv.sk" tvg-name="ducktv" tvg-logo="" group-title="Kids & Family",ducktv
 https://dash3.antik.sk/live/duck_tv/index.m3u8
 #EXTINF:-1 tvg-id="ducktv.sk" tvg-name="ducktv" tvg-logo="" group-title="Kids & Family",ducktv
@@ -857,6 +857,8 @@ http://91.235.165.117:8001/play/a061/index.m3u8
 https://jmp2.uk/plu-654ca7f92c1d3300086b608c.m3u8
 #EXTINF:-1 tvg-id="Nicktoons.us" tvg-name="Nicktoons" tvg-logo="" group-title="Kids & Family",Nicktoons
 http://41.205.93.154/NICKTOONS/index.m3u8
+#EXTINF:-1 tvg-id="Nicktoons.us" tvg-name="Nicktoons" tvg-logo="" group-title="Kids & Family",Nicktoons
+http://edge02.cdn.omxx.net/live/en/us/unit/nicktoons/index.m3u8
 #EXTINF:-1 tvg-id="NickToons90s.au" tvg-name="NickToons 90s" tvg-logo="" group-title="Kids & Family",NickToons 90s
 https://i.mjh.nz/.r/10-nicktoons-90s.m3u8
 #EXTINF:-1 tvg-id="NicktoonsAdria.hr" tvg-name="Nicktoons Adria" tvg-logo="" group-title="Kids & Family",Nicktoons Adria
@@ -1142,7 +1144,7 @@ https://bsttv.bonus-tv.ru/cdn/tamyr/playlist.m3u8
 #EXTINF:-1 tvg-id="TeenageMutantNinjaTurtles.de" tvg-name="Teenage Mutant Ninja Turtles" tvg-logo="" group-title="Kids & Family",Teenage Mutant Ninja Turtles
 https://jmp2.uk/plu-62619405c733e8000732d1fe.m3u8
 #EXTINF:-1 tvg-id="TeletoonPlus.fr" tvg-name="Teletoon+" tvg-logo="" group-title="Kids & Family",Teletoon+
-http://edge01.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8
+http://edge02.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8
 #EXTINF:-1 tvg-id="Teletubbies.uk" tvg-name="Teletubbies" tvg-logo="" group-title="Kids & Family",Teletubbies
 https://jmp2.uk/plu-66a10eeb46762a0008201e85.m3u8
 #EXTINF:-1 tvg-id="Teletubbies.uk" tvg-name="Teletubbies" tvg-logo="" group-title="Kids & Family",Teletubbies
@@ -1190,7 +1192,7 @@ https://pb-jc9emctsujawo.akamaized.net/playlist.m3u8
 #EXTINF:-1 tvg-id="ThePetCollective.us" tvg-name="The Pet Collective" tvg-logo="" group-title="Kids & Family",The Pet Collective
 https://8bcca9f4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fVGhlUGV0Q29sbGVjdGl2ZV9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="TiJi.fr" tvg-name="TiJi" tvg-logo="" group-title="Kids & Family",TiJi
-http://edge01.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8
+http://edge02.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8
 #EXTINF:-1 tvg-id="TiJi.ru" tvg-name="TiJi" tvg-logo="" group-title="Kids & Family",TiJi
 http://flussonic.linkintel.ru/tiji/index.m3u8
 #EXTINF:-1 tvg-id="TiJi.ru" tvg-name="TiJi" tvg-logo="" group-title="Kids & Family",TiJi
@@ -1250,7 +1252,7 @@ https://hls01ns.antenaplay.ro/hls/tralala-desene-animate-hd/index.m3u8
 #EXTINF:-1 tvg-id="TraLaLaTV.ro" tvg-name="TraLaLa TV" tvg-logo="" group-title="Kids & Family",TraLaLa TV
 https://hls01ns.antenaplay.ro/hls/tralala-hd/index.m3u8
 #EXTINF:-1 tvg-id="TringTring.al" tvg-name="Tring Tring" tvg-logo="" group-title="Kids & Family",Tring Tring
-http://edge01.cdn.omxx.net/live/al/al/unit/tring_tring/index.m3u8
+http://edge02.cdn.omxx.net/live/al/al/unit/tring_tring/index.m3u8
 #EXTINF:-1 tvg-id="TRTCocuk.tr" tvg-name="TRT Cocuk" tvg-logo="" group-title="Kids & Family",TRT Cocuk
 https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTDiyanetCocuk.tr" tvg-name="TRT Diyanet Cocuk" tvg-logo="" group-title="Kids & Family",TRT Diyanet Cocuk
