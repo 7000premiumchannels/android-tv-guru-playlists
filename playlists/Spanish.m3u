@@ -253,6 +253,8 @@ https://live-evg8.tv360.bitel.com.pe/bitel/amazonicatvSRT/playlist.m3u8
 https://videoserver.tmcreativos.com:19360/amazonicatv/amazonicatv.m3u8
 #EXTINF:-1 tvg-id="AMCBreak.es" tvg-name="AMC Break" tvg-logo="" group-title="Spanish",AMC Break
 http://edge02.cdn.omxx.net/live/es/es/unit/blaze/index.m3u8
+#EXTINF:-1 tvg-id="AMCLiving.es" tvg-name="AMC Living" tvg-logo="" group-title="Spanish",AMC Living
+http://edge02.cdn.omxx.net/live/es/es/unit/decasa/index.m3u8
 #EXTINF:-1 tvg-id="Ame47.do" tvg-name="Ame 47" tvg-logo="" group-title="Spanish",Ame 47
 https://ss2.tvrdomi.com:1936/ame47/ame47/playlist.m3u8
 #EXTINF:-1 tvg-id="AmericaInternacional.pe" tvg-name="America Internacional" tvg-logo="" group-title="Spanish",America Internacional
@@ -501,6 +503,8 @@ https://live1.ovalcast.com:3916/live/bcngospeltvlive.m3u8
 https://stream.oursnetworktv.com/latin/telegtmb/playlist.m3u8
 #EXTINF:-1 tvg-id="BDNBadalona.es" tvg-name="BDN Badalona" tvg-logo="" group-title="Spanish",BDN Badalona
 https://liveingesta318.cdnmedia.tv/badalonatvlive/smil:live.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="BeMad.es" tvg-name="Be Mad" tvg-logo="" group-title="Spanish",Be Mad
+http://edge02.cdn.omxx.net/live/es/es/unit/be_mad_hd/index.m3u8
 #EXTINF:-1 tvg-id="BeatsRadio.ar" tvg-name="Beats Radio" tvg-logo="" group-title="Spanish",Beats Radio
 https://videostream.shockmedia.com.ar:19360/beatsradio/beatsradio.m3u8
 #EXTINF:-1 tvg-id="BebetoTV.do" tvg-name="Bebeto TV" tvg-logo="" group-title="Spanish",Bebeto TV
@@ -971,6 +975,8 @@ https://streamconex.com:19360/santaclara-1/santaclara-1.m3u8
 https://streamconex.com:19360/villamaza/villamaza.m3u8
 #EXTINF:-1 tvg-id="Canal8.cr" tvg-name="Canal 8" tvg-logo="" group-title="Spanish",Canal 8
 https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8
+#EXTINF:-1 tvg-id="Canal8.hn" tvg-name="Canal 8" tvg-logo="" group-title="Spanish",Canal 8
+https://streaming.onnethn.com/TNH/index.m3u8
 #EXTINF:-1 tvg-id="Canal8CCProducciones.py" tvg-name="Canal 8 C&C Producciones" tvg-logo="" group-title="Spanish",Canal 8 C&C Producciones
 https://video.hostingcaaguazu.com:19360/canal8cvs/canal8cvs.m3u8
 #EXTINF:-1 tvg-id="Canal8Catacaos.pe" tvg-name="Canal 8 Catacaos" tvg-logo="" group-title="Spanish",Canal 8 Catacaos
@@ -1267,12 +1273,6 @@ http://179.60.224.196:8000/play/a0hw/index.m3u8
 http://181.78.8.199:8000/play/a0b0/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" tvg-logo="" group-title="Spanish",Caracol TV
 http://181.78.8.199:8000/play/a0jz/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" tvg-logo="" group-title="Spanish",Caracol TV
-http://181.78.12.119:16123/play/ch58/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" tvg-logo="" group-title="Spanish",Caracol TV
-http://181.78.12.119:16123/play/ch58a/index.m3u8
-#EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" tvg-logo="" group-title="Spanish",Caracol TV
-http://181.78.12.119:16123/play/ch58b/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" tvg-logo="" group-title="Spanish",Caracol TV
 http://181.78.17.228:8081/CARACOL-HD/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" tvg-logo="" group-title="Spanish",Caracol TV
@@ -1749,6 +1749,8 @@ https://cloudvideo.servers10.com:8081/8020/index.m3u8
 http://186.33.57.100:8000/play/a2o3/index.m3u8
 #EXTINF:-1 tvg-id="DTPlay.bo" tvg-name="DT Play" tvg-logo="" group-title="Spanish",DT Play
 https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8
+#EXTINF:-1 tvg-id="DTV.hn" tvg-name="DTV" tvg-logo="" group-title="Spanish",DTV
+https://streaming.onnethn.com/DTV/index.m3u8
 #EXTINF:-1 tvg-id="DTV.pe" tvg-name="DTV" tvg-logo="" group-title="Spanish",DTV
 https://live-evg7.tv360.bitel.com.pe/bitel/sabormixtvSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="DuendeTv.ec" tvg-name="Duende Tv" tvg-logo="" group-title="Spanish",Duende Tv
@@ -1897,6 +1899,8 @@ https://backend.energeek.cl/webtv/egretroweb/index.m3u8?token=ZZDemoIPTVGH
 https://cl-2.backend.energeek.cl/bkp/egfan/mobile/index.m3u8?token=IPTVgh26
 #EXTINF:-1 tvg-id="EnerGeekRadio.cl" tvg-name="EnerGeek Radio" tvg-logo="" group-title="Spanish",EnerGeek Radio
 https://cl-2.backend.energeek.cl/bkp/egradio/mobile/index.m3u8?token=IPTVgh26
+#EXTINF:-1 tvg-id="Energy.es" tvg-name="Energy" tvg-logo="" group-title="Spanish",Energy
+http://edge02.cdn.omxx.net/live/es/es/unit/energy/index.m3u8
 #EXTINF:-1 tvg-id="EnfoqueDigitalTV.cl" tvg-name="Enfoque Digital TV" tvg-logo="" group-title="Spanish",Enfoque Digital TV
 https://5eaccbab48461.streamlock.net:1936/8074/8074/playlist.m3u8
 #EXTINF:-1 tvg-id="Enlace.cr" tvg-name="Enlace" tvg-logo="" group-title="Spanish",Enlace
@@ -1923,12 +1927,8 @@ http://186.33.57.100:8000/play/a15t/index.m3u8
 https://streaming.onnethn.com/ENLACE/playlist.m3u8
 #EXTINF:-1 tvg-id="EnlaceJuvenil.cr" tvg-name="Enlace Juvenil" tvg-logo="" group-title="Spanish",Enlace Juvenil
 https://livecdnusa.enlace.plus/ejtv/smil:ejtv-hd.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="EnlaceTelevision.co" tvg-name="Enlace Television" tvg-logo="" group-title="Spanish",Enlace Television
-http://181.78.12.119:16123/play/ch33/index.m3u8
 #EXTINF:-1 tvg-id="Enntivision.do" tvg-name="Enntivision" tvg-logo="" group-title="Spanish",Enntivision
 https://edge.essastream.com/enntivision/playlist.m3u8
-#EXTINF:-1 tvg-id="EntelGolPlus.bo" tvg-name="Entel Gol+" tvg-logo="" group-title="Spanish",Entel Gol+
-http://186.33.57.100:8000/play/a2il/index.m3u8
 #EXTINF:-1 tvg-id="entelevision.do" tvg-name="entelevision" tvg-logo="" group-title="Spanish",entelevision
 https://stream.haislin.com/entelevision/index.m3u8
 #EXTINF:-1 tvg-id="EnterateRD.do" tvg-name="Enterate RD" tvg-logo="" group-title="Spanish",Enterate RD
@@ -2087,6 +2087,8 @@ https://5c0956165db0b.streamlock.net/ftv/directo/.m3u8
 http://186.148.196.100:8000/play/a00d
 #EXTINF:-1 tvg-id="FUTV.cr" tvg-name="FUTV" tvg-logo="" group-title="Spanish",FUTV
 http://186.33.57.100:8000/play/a179/index.m3u8
+#EXTINF:-1 tvg-id="FX.mx" tvg-name="FX" tvg-logo="" group-title="Spanish",FX
+http://edge02.cdn.omxx.net/live/en/us/unit/fxm/index.m3u8
 #EXTINF:-1 tvg-id="GalacticaTV.pe" tvg-name="Galactica TV" tvg-logo="" group-title="Spanish",Galactica TV
 https://stream.neux.site/memfs/e3f59eec-6b93-45e1-a2ab-c82381c2a9ec.m3u8
 #EXTINF:-1 tvg-id="GalaxiATeVe.do" tvg-name="GalaxiATeVe" tvg-logo="" group-title="Spanish",GalaxiATeVe
@@ -2202,8 +2204,6 @@ http://138.121.15.230:9002/GOLDEN-EDGE/index.m3u8
 #EXTINF:-1 tvg-id="GoldenEdge.mx" tvg-name="Golden Edge" tvg-logo="" group-title="Spanish",Golden Edge
 http://168.196.127.137:6001/play/a09p/index.m3u8
 #EXTINF:-1 tvg-id="GoldenEdge.mx" tvg-name="Golden Edge" tvg-logo="" group-title="Spanish",Golden Edge
-http://181.78.12.119:16123/play/ch47/index.m3u8
-#EXTINF:-1 tvg-id="GoldenEdge.mx" tvg-name="Golden Edge" tvg-logo="" group-title="Spanish",Golden Edge
 http://181.224.200.5:2277/play/a0bd/index.m3u8
 #EXTINF:-1 tvg-id="GoldenPlus.mx" tvg-name="Golden Plus" tvg-logo="" group-title="Spanish",Golden Plus
 http://45.5.118.152:8000/play/a03p/index.m3u8
@@ -2264,7 +2264,7 @@ https://fox.hostlagarto.com:8081/hmtv/index.m3u8
 #EXTINF:-1 tvg-id="HilandoFinoTV.do" tvg-name="Hilando Fino TV" tvg-logo="" group-title="Spanish",Hilando Fino TV
 https://stream1.28tv.online/HilandoFinoTvcanal77/index.m3u8
 #EXTINF:-1 tvg-id="Historia.es" tvg-name="Historia" tvg-logo="" group-title="Spanish",Historia
-https://d1k3vzh2ivy22k.cloudfront.net/Historia1080.m3u8
+http://edge02.cdn.omxx.net/live/es/es/unit/historia/index.m3u8
 #EXTINF:-1 tvg-id="Historia.es" tvg-name="Historia" tvg-logo="" group-title="Spanish",Historia
 https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8
 #EXTINF:-1 tvg-id="HistoriaYVida.es" tvg-name="Historia Y Vida" tvg-logo="" group-title="Spanish",Historia Y Vida
@@ -3046,8 +3046,6 @@ http://138.186.23.7:22281/nstv/nstv/playlist.m3u8
 #EXTINF:-1 tvg-id="NTN24.co" tvg-name="NTN24" tvg-logo="" group-title="Spanish",NTN24
 https://stream1.bitred.cl/ntn24/index.m3u8
 #EXTINF:-1 tvg-id="NTN24.co" tvg-name="NTN24" tvg-logo="" group-title="Spanish",NTN24
-http://181.78.12.119:16123/play/ch80/index.m3u8
-#EXTINF:-1 tvg-id="NTN24.co" tvg-name="NTN24" tvg-logo="" group-title="Spanish",NTN24
 http://181.224.200.5:2277/play/a026/index.m3u8
 #EXTINF:-1 tvg-id="NTN24.co" tvg-name="NTN24" tvg-logo="" group-title="Spanish",NTN24
 http://181.78.8.199:8000/play/a0a6/index.m3u8
@@ -3525,8 +3523,6 @@ https://live.obslivestream.com/tvoriente/index.m3u8
 http://190.60.41.52:25000/play/a03f/index.m3u8
 #EXTINF:-1 tvg-id="RalyTV.mx" tvg-name="Raly TV" tvg-logo="" group-title="Spanish",Raly TV
 https://cloudvideo.servers10.com:8081/8072/index.m3u8
-#EXTINF:-1 tvg-id="RanchenatoTV.co" tvg-name="Ranchenato TV" tvg-logo="" group-title="Spanish",Ranchenato TV
-http://181.78.12.119:16123/play/ch15/index.m3u8
 #EXTINF:-1 tvg-id="RBTV.py" tvg-name="RB TV" tvg-logo="" group-title="Spanish",RB TV
 https://video.hostingcaaguazu.com:19360/rbtv/rbtv.m3u8
 #EXTINF:-1 tvg-id="RCCTV.py" tvg-name="RCC TV" tvg-logo="" group-title="Spanish",RCC TV
@@ -3889,6 +3885,8 @@ https://5790d294af2dc.streamlock.net/streamtv/streamtv/playlist.m3u8
 http://rtmp.info:1935/soltv/envivo/playlist.m3u8
 #EXTINF:-1 tvg-id="SolTV.sv" tvg-name="SolTV" tvg-logo="" group-title="Spanish",SolTV
 https://videostream.shockmedia.com.ar/hls/canalsoltv/canalsoltv.m3u8
+#EXTINF:-1 tvg-id="Somos.es" tvg-name="Somos" tvg-logo="" group-title="Spanish",Somos
+http://edge02.cdn.omxx.net/live/es/es/unit/somos/index.m3u8
 #EXTINF:-1 tvg-id="SomosEntreRios.ar" tvg-name="Somos Entre Rios" tvg-logo="" group-title="Spanish",Somos Entre Rios
 https://live20.bozztv.com/akamaissh101/ssh101/somosentrerios/playlist.m3u8
 #EXTINF:-1 tvg-id="SomosTV.ve" tvg-name="Somos TV" tvg-logo="" group-title="Spanish",Somos TV
@@ -4563,6 +4561,8 @@ https://vcp12.myplaytv.com/trt/trt/playlist.m3u8
 http://181.114.57.246:4000/play/9w2G3HTtuTmrtgPZ/index.m3u8
 #EXTINF:-1 tvg-id="TSi.hn" tvg-name="TSi" tvg-logo="" group-title="Spanish",TSi
 https://mdstrm.com/live-stream-playlist/6287fdc9303e3008289ab711.m3u8
+#EXTINF:-1 tvg-id="TSi.hn" tvg-name="TSi" tvg-logo="" group-title="Spanish",TSi
+https://streaming.onnethn.com/TSI/index.m3u8
 #EXTINF:-1 tvg-id="TuTV.ve" tvg-name="Tu TV" tvg-logo="" group-title="Spanish",Tu TV
 https://astl-mainstr.qvixsolutions.com/asltvtu_ext/index.m3u8
 #EXTINF:-1 tvg-id="TuUniversoTV.co" tvg-name="Tu Universo TV" tvg-logo="" group-title="Spanish",Tu Universo TV
@@ -4621,6 +4621,8 @@ https://183.giatvcdn.com/ssh101/ssh101/carigsotv2026/playlist.m3u8
 https://cloud2.streaminglivehd.com:1936/8004/8004/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCentroHD.hn" tvg-name="TV Centro HD" tvg-logo="" group-title="Spanish",TV Centro HD
 https://cloud2.streaminglivehd.com:1936/8032/8032/playlist.m3u8
+#EXTINF:-1 tvg-id="TVChile.cl" tvg-name="TV Chile" tvg-logo="" group-title="Spanish",TV Chile
+https://streaming.onnethn.com/TV_CHILE/index.m3u8
 #EXTINF:-1 tvg-id="TVColorCanal36.ec" tvg-name="TV Color Canal 36" tvg-logo="" group-title="Spanish",TV Color Canal 36
 https://video.compuwebecuador.com:3067/live/tvcolorlive.m3u8
 #EXTINF:-1 tvg-id="TVCopan.hn" tvg-name="TV Copan" tvg-logo="" group-title="Spanish",TV Copan
@@ -5040,6 +5042,8 @@ https://live-evg11.tv360.bitel.com.pe/bitel/uraniotv/playlist.m3u8
 #EXTINF:-1 tvg-id="UnivisionLatinAmerica.mx" tvg-name="Univision Latin America" tvg-logo="" group-title="Spanish",Univision Latin America
 http://138.121.15.230:9002/UNIVISION/index.m3u8
 #EXTINF:-1 tvg-id="UnivisionLatinAmerica.mx" tvg-name="Univision Latin America" tvg-logo="" group-title="Spanish",Univision Latin America
+https://streaming.onnethn.com/UNIVISION/index.m3u8
+#EXTINF:-1 tvg-id="UnivisionLatinAmerica.mx" tvg-name="Univision Latin America" tvg-logo="" group-title="Spanish",Univision Latin America
 http://15.204.246.24:8080/UnivisionHD/index.m3u8
 #EXTINF:-1 tvg-id="UnivisionLatinAmerica.mx" tvg-name="Univision Latin America" tvg-logo="" group-title="Spanish",Univision Latin America
 http://190.93.224.42/UNIVISION/index.m3u8
@@ -5139,6 +5143,8 @@ https://copacogen.desdeparaguay.net/villaelisatv/villaelisatv/playlist.m3u8?admi
 https://micanal.ovh/livestreams/515.AUTOOAAZ721F.m3u8
 #EXTINF:-1 tvg-id="VintageMusic.cr" tvg-name="Vintage Music" tvg-logo="" group-title="Spanish",Vintage Music
 https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8
+#EXTINF:-1 tvg-id="VinTV.es" tvg-name="VinTV" tvg-logo="" group-title="Spanish",VinTV
+http://edge02.cdn.omxx.net/live/es/es/unit/enfamilia/index.m3u8
 #EXTINF:-1 tvg-id="VinxTV.es" tvg-name="Vinx TV" tvg-logo="" group-title="Spanish",Vinx TV
 https://live.enfoque.media:5443/live/streams/vinxtv.m3u8
 #EXTINF:-1 tvg-id="Vision.pe" tvg-name="Vision" tvg-logo="" group-title="Spanish",Vision
@@ -5227,6 +5233,8 @@ https://unlimited6-cl.dps.live/vtv/vtv.smil/playlist.m3u8
 https://media.streambrothers.com:19360/8308/8308.m3u8
 #EXTINF:-1 tvg-id="Wapp.cl" tvg-name="Wapp" tvg-logo="" group-title="Spanish",Wapp
 https://stream.wapptv.cl/video/index.m3u8
+#EXTINF:-1 tvg-id="WarnerTV.es" tvg-name="Warner TV" tvg-logo="" group-title="Spanish",Warner TV
+http://edge02.cdn.omxx.net/live/es/es/unit/warner_tv/index.m3u8
 #EXTINF:-1 tvg-id="WataVision.ve" tvg-name="Wata Vision" tvg-logo="" group-title="Spanish",Wata Vision
 https://live20.bozztv.com/giatv/giatv-watavision/watavision/chunks.m3u8
 #EXTINF:-1 tvg-id="WataVision.ve" tvg-name="Wata Vision" tvg-logo="" group-title="Spanish",Wata Vision
@@ -5245,8 +5253,6 @@ http://187.102.210.46/WILLAX/index.m3u8
 http://38.250.174.39:8199/play/a03q/index.m3u8
 #EXTINF:-1 tvg-id="WinSports.co" tvg-name="Win Sports" tvg-logo="" group-title="Spanish",Win Sports
 http://138.121.15.230:9002/WIN-SPORT/index.m3u8
-#EXTINF:-1 tvg-id="WinSports.co" tvg-name="Win Sports" tvg-logo="" group-title="Spanish",Win Sports
-http://181.78.12.119:16123/play/ch18/index.m3u8
 #EXTINF:-1 tvg-id="WinSports.co" tvg-name="Win Sports" tvg-logo="" group-title="Spanish",Win Sports
 http://15.204.146.163:8002/play/a00h/index.m3u8
 #EXTINF:-1 tvg-id="WinSports.co" tvg-name="Win Sports" tvg-logo="" group-title="Spanish",Win Sports
@@ -5311,6 +5317,8 @@ https://stmv6.voxtvhd.com.br/cineclasico/cineclasico/playlist.m3u8
 https://stmv6.voxtvhd.com.br/cineterror/cineterror/playlist.m3u8
 #EXTINF:-1 tvg-id="XtremoChannel.do" tvg-name="Xtremo Channel" tvg-logo="" group-title="Spanish",Xtremo Channel
 https://ss2.tvrdomi.com:1936/xtremochannel/xtremochannel/playlist.m3u8
+#EXTINF:-1 tvg-id="XTRM.es" tvg-name="XTRM" tvg-logo="" group-title="Spanish",XTRM
+http://edge02.cdn.omxx.net/live/es/es/unit/xtrm_hd/index.m3u8
 #EXTINF:-1 tvg-id="Yunavision.do" tvg-name="Yunavision" tvg-logo="" group-title="Spanish",Yunavision
 https://tele-stream.telecasa.net/live/st1/yunavision-hd/index.m3u8
 #EXTINF:-1 tvg-id="YurimaguasTV.pe" tvg-name="Yurimaguas TV" tvg-logo="" group-title="Spanish",Yurimaguas TV
