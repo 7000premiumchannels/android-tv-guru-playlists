@@ -41,8 +41,6 @@ https://cdn.pishow.tv/ott/live/1007/master.m3u8
 https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8
 #EXTINF:-1 tvg-id="6TVTelugu.in" tvg-name="6 TV Telugu" tvg-logo="" group-title="US News & Weather",6 TV Telugu
 https://yuppparoriglin.akamaized.net/181224/smil:6tv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="7News.pk" tvg-name="7 News" tvg-logo="" group-title="US News & Weather",7 News
-https://sscsott.com/7news/live/index.m3u8
 #EXTINF:-1 tvg-id="9PlusNews.in" tvg-name="9 Plus News" tvg-logo="" group-title="US News & Weather",9 Plus News
 https://stream.ottlive.co.in/9plusnews/index.m3u8
 #EXTINF:-1 tvg-id="92NewsHD.pk" tvg-name="92 News HD" tvg-logo="" group-title="US News & Weather",92 News HD
@@ -69,6 +67,8 @@ https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453
 https://indianews-yupp.vgcdn.net/aajkikhabar/index.m3u8
 #EXTINF:-1 tvg-id="AajKiKhabar.in" tvg-name="Aaj Ki Khabar" tvg-logo="" group-title="US News & Weather",Aaj Ki Khabar
 https://mumt04.tangotv.in/m18aqlK4AAJKIKHABAR/index.m3u8
+#EXTINF:-1 tvg-id="AajNews.pk" tvg-name="Aaj News" tvg-logo="" group-title="US News & Weather",Aaj News
+https://live.msnetworks.net/aaj-news/master.m3u8
 #EXTINF:-1 tvg-id="AajTak.in" tvg-name="Aaj Tak" tvg-logo="" group-title="US News & Weather",Aaj Tak
 https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8
 #EXTINF:-1 tvg-id="AajTak.in" tvg-name="Aaj Tak" tvg-logo="" group-title="US News & Weather",Aaj Tak
@@ -391,6 +391,8 @@ https://d1msejlow1t3l4.cloudfront.net/fta/anb/playlist.m3u8
 https://fta.ektv.in/live/101/101_0.m3u8
 #EXTINF:-1 tvg-id="ANBNews.in" tvg-name="ANB News" tvg-logo="" group-title="US News & Weather",ANB News
 https://mumt05.tangotv.in/87NeALx2ANBNEWSNATIONAL/index.m3u8
+#EXTINF:-1 tvg-id="ANC.ph" tvg-name="ANC" tvg-logo="" group-title="US News & Weather",ANC
+https://tinyurl.com/ANCPinoy
 #EXTINF:-1 tvg-id="AnewZTV.az" tvg-name="AnewZ TV" tvg-logo="" group-title="US News & Weather",AnewZ TV
 http://svln.li/anewz.m3u8
 #EXTINF:-1 tvg-id="AnewZTV.az" tvg-name="AnewZ TV" tvg-logo="" group-title="US News & Weather",AnewZ TV
@@ -953,6 +955,8 @@ http://hwapi.yntv.net/ew265l/848y54.m3u8
 http://live.cztv.cc:85/live/xwpd.m3u8
 #EXTINF:-1 tvg-id="City41.pk" tvg-name="City 41" tvg-logo="" group-title="US News & Weather",City 41
 http://163.61.227.29:8000/play/a02r/index.m3u8
+#EXTINF:-1 tvg-id="City42.pk" tvg-name="City 42" tvg-logo="" group-title="US News & Weather",City 42
+https://live.msnetworks.net/city-42/master.m3u8
 #EXTINF:-1 tvg-id="CityNewsCalgary.ca" tvg-name="CityNews Calgary" tvg-logo="" group-title="US News & Weather",CityNews Calgary
 https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/master.m3u8
 #EXTINF:-1 tvg-id="CityNewsEdmonton.ca" tvg-name="CityNews Edmonton" tvg-logo="" group-title="US News & Weather",CityNews Edmonton
@@ -975,6 +979,8 @@ https://mumt05.tangotv.in/87NeALx2CNA/index.m3u8
 https://cdn4.skygo.mn/live/disk1/CNBC/HLSv3-FTA/CNBC.m3u8
 #EXTINF:-1 tvg-id="CNBCUK.uk" tvg-name="CNBC UK" tvg-logo="" group-title="US News & Weather",CNBC UK
 https://amg01079-nbcuuk-amg01079c2-lg-gb-2030.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="CNBCUK.uk" tvg-name="CNBC UK" tvg-logo="" group-title="US News & Weather",CNBC UK
+http://94.130.33.171:8089/202/index.m3u8
 #EXTINF:-1 tvg-id="CNBCUK.uk" tvg-name="CNBC UK" tvg-logo="" group-title="US News & Weather",CNBC UK
 https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CNews.fr" tvg-name="CNews" tvg-logo="" group-title="US News & Weather",CNews
@@ -1006,9 +1012,17 @@ https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3
 #EXTINF:-1 tvg-id="CNNenEspanol.us" tvg-name="CNN en Espanol" tvg-logo="" group-title="US News & Weather",CNN en Espanol
 https://streaming.onnethn.com/CNN_ESPANOL/playlist.m3u8
 #EXTINF:-1 tvg-id="CNNHeadlines.us" tvg-name="CNN Headlines" tvg-logo="" group-title="US News & Weather",CNN Headlines
-https://sky-ptcn-lsai-prod.fullscreen.nz/v1/manifest/af7b78f320a8da8b5b96b00dca6e4e7a96896492/sky-ptcn-prod-v1/937d5bf2-a71a-45f5-9243-b3180b19162b/4.m3u8
-#EXTINF:-1 tvg-id="CNNHeadlines.us" tvg-name="CNN Headlines" tvg-logo="" group-title="US News & Weather",CNN Headlines
 https://amg01918-cnnus-amg01918c1-vizio-us-1813.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnheadlines-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="CNNHeadlinesInternational.us" tvg-name="CNN Headlines International" tvg-logo="" group-title="US News & Weather",CNN Headlines International
+https://jmp2.uk/plu-66c45c0de7f5e80008b82005.m3u8
+#EXTINF:-1 tvg-id="CNNHeadlinesInternational.us" tvg-name="CNN Headlines International" tvg-logo="" group-title="US News & Weather",CNN Headlines International
+https://jmp2.uk/plu-66c45b36a72e7b0008a2b291.m3u8
+#EXTINF:-1 tvg-id="CNNHeadlinesInternational.us" tvg-name="CNN Headlines International" tvg-logo="" group-title="US News & Weather",CNN Headlines International
+https://jmp2.uk/plu-66c45ba803e3b20008d8c294.m3u8
+#EXTINF:-1 tvg-id="CNNHeadlinesInternational.us" tvg-name="CNN Headlines International" tvg-logo="" group-title="US News & Weather",CNN Headlines International
+https://jmp2.uk/plu-66dff9d46ad04d0008fda4de.m3u8
+#EXTINF:-1 tvg-id="CNNHeadlinesInternational.us" tvg-name="CNN Headlines International" tvg-logo="" group-title="US News & Weather",CNN Headlines International
+https://sky-ptcn-lsai-prod.fullscreen.nz/v1/manifest/af7b78f320a8da8b5b96b00dca6e4e7a96896492/sky-ptcn-prod-v1/937d5bf2-a71a-45f5-9243-b3180b19162b/4.m3u8
 #EXTINF:-1 tvg-id="CNNIndonesia.id" tvg-name="CNN Indonesia" tvg-logo="" group-title="US News & Weather",CNN Indonesia
 https://video.detik.com/livecnn/smil:cnntv/chunklist_w268557525_b384000_sleng.m3u8
 #EXTINF:-1 tvg-id="CNNInternational.us" tvg-name="CNN International" tvg-logo="" group-title="US News & Weather",CNN International
@@ -1103,6 +1117,8 @@ https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
 https://cdn0-03837-liveedge0.dna.ip-only.net/03837-liveedge0/smil:03837-tx4/playlist.m3u8
 #EXTINF:-1 tvg-id="DidgahTV.us" tvg-name="Didgah TV" tvg-logo="" group-title="US News & Weather",Didgah TV
 https://media.streambrothers.com:1936/8276/8276/playlist.m3u8
+#EXTINF:-1 tvg-id="Digi24.ro" tvg-name="Digi 24" tvg-logo="" group-title="US News & Weather",Digi 24
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444046
 #EXTINF:-1 tvg-id="Digi24.ro" tvg-name="Digi 24" tvg-logo="" group-title="US News & Weather",Digi 24
 https://edge-ar.rcs-rds.ro/digi24ar/index.m3u8
 #EXTINF:-1 tvg-id="DijlahTV.iq" tvg-name="Dijlah TV" tvg-logo="" group-title="US News & Weather",Dijlah TV
@@ -1323,6 +1339,8 @@ https://cdn-euronews.akamaized.net/live/eds/euronews-es/25053/index.m3u8
 https://jmp2.uk/plu-619d59b7cbef25000728221c.m3u8
 #EXTINF:-1 tvg-id="Europe1TV.fr" tvg-name="Europe 1 TV" tvg-logo="" group-title="US News & Weather",Europe 1 TV
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/misc/europe-1-tv-dm.m3u8
+#EXTINF:-1 tvg-id="ExpressNews.pk" tvg-name="Express News" tvg-logo="" group-title="US News & Weather",Express News
+https://live.msnetworks.net/express-news/master.m3u8
 #EXTINF:-1 tvg-id="ExpressenTV.se" tvg-name="Expressen TV" tvg-logo="" group-title="US News & Weather",Expressen TV
 https://cdn0-03837-liveedge0.dna.ip-only.net/03837-liveedge0/smil:03837-tx2/playlist.m3u8
 #EXTINF:-1 tvg-id="ExtraProNews.gr" tvg-name="Extra ProNews" tvg-logo="" group-title="US News & Weather",Extra ProNews
@@ -1488,6 +1506,8 @@ https://live-gbnews.simplestreamcdn.com/live5/gbnews/bitrate1.isml/manifest.m3u8
 #EXTINF:-1 tvg-id="GBNews.uk" tvg-name="GB News" tvg-logo="" group-title="US News & Weather",GB News
 https://live-gbnews.simplestreamcdn.com/s3/gbnews_subs/index.m3u8
 #EXTINF:-1 tvg-id="GBNews.uk" tvg-name="GB News" tvg-logo="" group-title="US News & Weather",GB News
+http://94.130.33.171:8089/178/index.m3u8
+#EXTINF:-1 tvg-id="GBNews.uk" tvg-name="GB News" tvg-logo="" group-title="US News & Weather",GB News
 https://rakutenaa-lightning-gbnews-rakuten-ccoa9.amagi.tv/playlist/rakutenAA-lightning-gbnews-rakuten/playlist.m3u8
 #EXTINF:-1 tvg-id="GBNews.uk" tvg-name="GB News" tvg-logo="" group-title="US News & Weather",GB News
 https://amg01076-lightningintern-gbnews-samsunguk-0lu52.amagi.tv/playlist.m3u8
@@ -1647,6 +1667,8 @@ https://hoytv-live-stream.hoy.tv/ch78/index.m3u8
 https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/HRT4/default/index.mpd
 #EXTINF:-1 tvg-id="HTV9.vn" tvg-name="HTV9" tvg-logo="" group-title="US News & Weather",HTV9
 https://dethich.pw/htv9/index.m3u8
+#EXTINF:-1 tvg-id="HumNews.pk" tvg-name="Hum News" tvg-logo="" group-title="US News & Weather",Hum News
+https://live.msnetworks.net/hum-news/master.m3u8
 #EXTINF:-1 tvg-id="HumaBetangTV.id" tvg-name="Huma Betang TV" tvg-logo="" group-title="US News & Weather",Huma Betang TV
 https://v3.siar.us/humabetangtv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="HunanNewsChannel.cn" tvg-name="Hunan News Channel" tvg-logo="" group-title="US News & Weather",Hunan News Channel
@@ -2073,8 +2095,6 @@ https://fta.ektv.in/live/657/master.m3u8
 https://mumt07.tangotv.in/zHjX9OFlMANTAVYA24X7NEWS/index.m3u8
 #EXTINF:-1 tvg-id="MarkizaTNLive.sk" tvg-name="Markiza TN Live" tvg-logo="" group-title="US News & Weather",Markiza TN Live
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-adhoc12/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-id="MashriqTV.pk" tvg-name="Mashriq TV" tvg-logo="" group-title="US News & Weather",Mashriq TV
-https://cdn4.mjunoon.tv:8087/streamtest/108M/chunks.m3u8
 #EXTINF:-1 tvg-id="MathrubhumiNews.in" tvg-name="Mathrubhumi News" tvg-logo="" group-title="US News & Weather",Mathrubhumi News
 https://dn5yap910rvbg.cloudfront.net/live/mbnews/master.m3u8
 #EXTINF:-1 tvg-id="MathrubhumiNews.in" tvg-name="Mathrubhumi News" tvg-logo="" group-title="US News & Weather",Mathrubhumi News
@@ -2271,6 +2291,8 @@ https://fta.ektv.in/live/681/master.m3u8
 https://mumt05.tangotv.in/87NeALx2NENEWS/index.m3u8
 #EXTINF:-1 tvg-id="NeoNews.pk" tvg-name="Neo News" tvg-logo="" group-title="US News & Weather",Neo News
 https://vodzong.mjunoon.tv:8087/streamtest/Neo-110/playlist.m3u8
+#EXTINF:-1 tvg-id="NERYTV.br" tvg-name="NERY TV" tvg-logo="" group-title="US News & Weather",NERY TV
+https://stmv8.samcast.com.br/neryfm/neryfm/playlist.m3u8
 #EXTINF:-1 tvg-id="News1India.in" tvg-name="News 1 India" tvg-logo="" group-title="US News & Weather",News 1 India
 https://fta.ektv.in/live/102/102_0.m3u8
 #EXTINF:-1 tvg-id="News1India.in" tvg-name="News 1 India" tvg-logo="" group-title="US News & Weather",News 1 India
@@ -2843,6 +2865,8 @@ https://live.msnetworks.net/ptv-news/master.m3u8
 http://103.175.73.12:8080/live/237/237_0.m3u8
 #EXTINF:-1 tvg-id="PublicFirst.in" tvg-name="Public First" tvg-logo="" group-title="US News & Weather",Public First
 https://samitaorigin.tangotv.in/PUBLICFIRST/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="PublicNews.pk" tvg-name="Public News" tvg-logo="" group-title="US News & Weather",Public News
+https://live.msnetworks.net/public-tv/master.m3u8
 #EXTINF:-1 tvg-id="PublicTV.in" tvg-name="Public TV" tvg-logo="" group-title="US News & Weather",Public TV
 https://fta.ektv.in/live/241/master.m3u8
 #EXTINF:-1 tvg-id="PublicTV.in" tvg-name="Public TV" tvg-logo="" group-title="US News & Weather",Public TV
@@ -3045,6 +3069,8 @@ https://rt-fra.rttv.com/live/rtfrance/playlist.m3u8
 https://mumbai-edge.smartplaytv.in/RTIndia/index.m3u8
 #EXTINF:-1 tvg-id="RTIndia.in" tvg-name="RT India" tvg-logo="" group-title="US News & Weather",RT India
 https://rt-india.rttv.com/dvr/rtindia/playlist.m3u8
+#EXTINF:-1 tvg-id="RTENews.ie" tvg-name="RTE News" tvg-logo="" group-title="US News & Weather",RTE News
+https://live.rte.ie/live/a/channel3/channel3.isml/.mpd?dvr_window_length=30&available=1798552500&expiry=1798585200&ip=80.233.72.155&filter=systemBitrate%3C%3D7000000&token1=2e5ffcc7082a02540d291ae6521ee9ef6850ba7630272fc8741c99a74c948e54
 #EXTINF:-1 tvg-id="RTHKTV35.hk" tvg-name="RTHK TV 35" tvg-logo="" group-title="US News & Weather",RTHK TV 35
 https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8
 #EXTINF:-1 tvg-id="RTPNoticias.pt" tvg-name="RTP Noticias" tvg-logo="" group-title="US News & Weather",RTP Noticias
@@ -3379,6 +3405,8 @@ https://stream.ottlive.co.in/sudarshannews/index.m3u8
 https://streams.tangotv.in/SUDARSHANNEWS/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="SudarshanNews.in" tvg-name="Sudarshan News" tvg-logo="" group-title="US News & Weather",Sudarshan News
 https://d1msejlow1t3l4.cloudfront.net/fta/sudarshan/playlist.m3u8
+#EXTINF:-1 tvg-id="SunoNewsHD.pk" tvg-name="Suno News HD" tvg-logo="" group-title="US News & Weather",Suno News HD
+https://live.msnetworks.net/suno-news/master.m3u8
 #EXTINF:-1 tvg-id="SuperExpressTV.pl" tvg-name="Super Express TV" tvg-logo="" group-title="US News & Weather",Super Express TV
 https://prx-y5cf8.mediatool.tv/playout/sepl-abr67/index.m3u8
 #EXTINF:-1 tvg-id="SuryaSamachar.in" tvg-name="Surya Samachar" tvg-logo="" group-title="US News & Weather",Surya Samachar
@@ -3674,6 +3702,8 @@ https://video01.logicahost.com.br/tvideonews/tvideonews/playlist.m3u8
 #EXTINF:-1 tvg-id="TVKStella.pl" tvg-name="TVK Stella" tvg-logo="" group-title="US News & Weather",TVK Stella
 https://stream.tvkstella.pl/stella/stella.m3u8
 #EXTINF:-1 tvg-id="TVMnewsPlus.mt" tvg-name="TVMnews+" tvg-logo="" group-title="US News & Weather",TVMnews+
+http://stream.smashmalta.com:25461/smash/public/20
+#EXTINF:-1 tvg-id="TVMnewsPlus.mt" tvg-name="TVMnews+" tvg-logo="" group-title="US News & Weather",TVMnews+
 http://80.79.6.221:25461/smash/public/20
 #EXTINF:-1 tvg-id="TVNNews.in" tvg-name="TVN News" tvg-logo="" group-title="US News & Weather",TVN News
 https://cdn.pishow.tv/ott/live/10010/master.m3u8
@@ -3769,6 +3799,8 @@ https://d1msejlow1t3l4.cloudfront.net/fta/vtvgujarati/playlist.m3u8
 https://live1.ottlive.co.in/vtvgujarati/vtvgujarati/index.m3u8
 #EXTINF:-1 tvg-id="W14DKD142.us" tvg-name="W14DK-D 14.2" tvg-logo="" group-title="US News & Weather",W14DK-D 14.2
 https://2-fss-2.streamhoster.com/pl_118/204972-1954106-1/playlist.m3u8
+#EXTINF:-1 tvg-id="WANF461.us" tvg-name="WANF 46.1" tvg-logo="" group-title="US News & Weather",WANF 46.1
+https://amg00312-amg00312c28-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c28-amgplt0022/playlist.m3u8
 #EXTINF:-1 tvg-id="WeatherNation.us" tvg-name="WeatherNation" tvg-logo="" group-title="US News & Weather",WeatherNation
 https://aka-live1050.delivery.roku.com/90ba101a-eef0-4c48-b464-b5ef935b5dcb/t2-origin/out/v1/live.m3u8
 #EXTINF:-1 tvg-id="WeatherNation.us" tvg-name="WeatherNation" tvg-logo="" group-title="US News & Weather",WeatherNation
