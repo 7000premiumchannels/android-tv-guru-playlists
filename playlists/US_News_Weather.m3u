@@ -256,8 +256,6 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=5617
 #EXTINF:-1 tvg-id="AlArabyTV2.qa" tvg-name="Al Araby TV 2" tvg-logo="" group-title="US News & Weather",Al Araby TV 2
 https://origin-cae-t482536.cdn.nextologies.com/63d8c759c5db83b4/25c4f89d27a79014ALA2306/playlist.m3u8
 #EXTINF:-1 tvg-id="AlEkhbariya.sa" tvg-name="Al Ekhbariya" tvg-logo="" group-title="US News & Weather",Al Ekhbariya
-https://m3u8-byte.alwaysdata.net/live/4.m3u8
-#EXTINF:-1 tvg-id="AlEkhbariya.sa" tvg-name="Al Ekhbariya" tvg-logo="" group-title="US News & Weather",Al Ekhbariya
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8
 #EXTINF:-1 tvg-id="AlEkhbariya.sa" tvg-name="Al Ekhbariya" tvg-logo="" group-title="US News & Weather",Al Ekhbariya
 https://cdn-globecast.akamaized.net/live/eds/al_ekhbariya/hls_roku/index.m3u8
@@ -303,8 +301,6 @@ https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/al_jazeera_english/live.liv
 https://fta.ektv.in/live/318/master.m3u8
 #EXTINF:-1 tvg-id="AlJazeera.qa" tvg-name="Al Jazeera" tvg-logo="" group-title="US News & Weather",Al Jazeera
 https://streams.tangotv.in/ALJAZEERAHD/ORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="AlJazeera.qa" tvg-name="Al Jazeera" tvg-logo="" group-title="US News & Weather",Al Jazeera
-https://cdn-7.pishow.tv/live/429/master.m3u8
 #EXTINF:-1 tvg-id="AlJazeera.qa" tvg-name="Al Jazeera" tvg-logo="" group-title="US News & Weather",Al Jazeera
 https://dash4.antik.sk/live/test_aljazeera_eng/playlist.m3u8
 #EXTINF:-1 tvg-id="AlJazeera.qa" tvg-name="Al Jazeera" tvg-logo="" group-title="US News & Weather",Al Jazeera
@@ -1045,8 +1041,6 @@ https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/cnnpt.m3u8
 http://88.212.15.50/live/test_cnn_pirma_news/playlist.m3u8
 #EXTINF:-1 tvg-id="CNNTurk.tr" tvg-name="CNN Turk" tvg-logo="" group-title="US News & Weather",CNN Turk
 http://85.117.61.84/cnnturk/index.m3u8
-#EXTINF:-1 tvg-id="CNNj.jp" tvg-name="CNNj" tvg-logo="" group-title="US News & Weather",CNNj
-http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun
 #EXTINF:-1 tvg-id="CorfuChannel.gr" tvg-name="Corfu Channel" tvg-logo="" group-title="US News & Weather",Corfu Channel
 https://itv.streams.ovh:1936/corfuchannel/corfuchannel/playlist.m3u8
 #EXTINF:-1 tvg-id="Crimea24.ru" tvg-name="Crimea 24" tvg-logo="" group-title="US News & Weather",Crimea 24
@@ -2882,8 +2876,6 @@ https://streams.tangotv.in/PUTHIYATHALAIMURAI/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="PuthiyaThalaimuraiExpress.in" tvg-name="Puthiya Thalaimurai Express" tvg-logo="" group-title="US News & Weather",Puthiya Thalaimurai Express
 https://samitaorigin.tangotv.in/PUTHIYAEXPRESS/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="QBC.qa" tvg-name="QBC" tvg-logo="" group-title="US News & Weather",QBC
-https://googlecdn1.alkassdigital.net/livestream/qbc4/main.m3u8
-#EXTINF:-1 tvg-id="QBC.qa" tvg-name="QBC" tvg-logo="" group-title="US News & Weather",QBC
 https://live.kwikmotion.com/qbusinesslive/qbusiness.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="QTV1.cn" tvg-name="QTV-1" tvg-logo="" group-title="US News & Weather",QTV-1
 http://119.166.53.110:85/tsfile/live/1000_1.m3u8?authid=0&key=txiptv&playlive=1
@@ -3690,8 +3682,6 @@ https://stream.tvkstella.pl/stella/stella.m3u8
 #EXTINF:-1 tvg-id="TVMnewsPlus.mt" tvg-name="TVMnews+" tvg-logo="" group-title="US News & Weather",TVMnews+
 http://stream.smashmalta.com:25461/smash/public/20
 #EXTINF:-1 tvg-id="TVMnewsPlus.mt" tvg-name="TVMnews+" tvg-logo="" group-title="US News & Weather",TVMnews+
-https://dist7.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/3/0/index.m3u8
-#EXTINF:-1 tvg-id="TVMnewsPlus.mt" tvg-name="TVMnews+" tvg-logo="" group-title="US News & Weather",TVMnews+
 http://80.79.6.221:25461/smash/public/20
 #EXTINF:-1 tvg-id="TVNNews.in" tvg-name="TVN News" tvg-logo="" group-title="US News & Weather",TVN News
 https://cdn.pishow.tv/ott/live/10010/master.m3u8
@@ -3843,6 +3833,8 @@ https://mumt06.tangotv.in/qYyB8fXVWPNWORLDPUNJABI/index.m3u8
 https://pubads.g.doubleclick.net/ssai/event/tQD6w9OJQVOobcyV3Dammw/master.m3u8
 #EXTINF:-1 tvg-id="WSOCNow.us" tvg-name="WSOC Now" tvg-logo="" group-title="US News & Weather",WSOC Now
 https://amg00327-coxmediagroup-wsocbreaking-plex-t51et.amagi.tv/playlist/amg00327-coxmediagroup-wsocbreaking-plex/playlist.m3u8
+#EXTINF:-1 tvg-id="Zagros24.iq" tvg-name="Zagros 24" tvg-logo="" group-title="US News & Weather",Zagros 24
+https://hlspackager.akamaized.net/live/DB/ZAGROS_24/HLS/ZAGROS_24.m3u8
 #EXTINF:-1 tvg-id="Zee24Ghanta.in" tvg-name="Zee 24 Ghanta" tvg-logo="" group-title="US News & Weather",Zee 24 Ghanta
 https://d2dsoyvkr33m05.cloudfront.net/index_4.m3u8
 #EXTINF:-1 tvg-id="Zee24Kalak.in" tvg-name="Zee 24 Kalak" tvg-logo="" group-title="US News & Weather",Zee 24 Kalak
